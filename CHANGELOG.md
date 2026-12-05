@@ -20,3 +20,8 @@
 
 - Added 16 German standards and 70 individual PDF editions (EN 27, RU 27, DE 16).
 - Added repeatable PDF build and article download links. Remaining translations marked EN.
+
+## German catalogue completed - 2026-12-05
+
+- All 27 German documents are available in Markdown, HTML and PDF. English and Russian editions refreshed.
+- Total: 81 PDF editions. Four language editions remain pending.
