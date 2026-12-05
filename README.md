@@ -2,7 +2,7 @@
 
 # n0hup // RELAY | Standards & Conventions
 
-**Version 1.1 · Release candidate · Private repository**
+**Version 1.1 · Public release candidate**
 
 A unified framework for brand identity, open internet conventions, technical documentation and reproducible PDF publishing. Maintained by IT Service International.
 
@@ -71,10 +71,10 @@ The renderer checks font embedding before publication and refuses to overwrite e
 
 ## Licensing
 
-Original software: MIT · Documentation: CC BY 4.0 · Brand: reserved. See [licensing matrix](LICENSING.md) and [license notice](LICENSE).
+Original software: MIT · Documentation: CC BY 4.0 · Brand: reserved. See [licensing matrix](LICENSING.md) and [software license](LICENSE).
 
 ## Governance
 
-This repository is a review candidate, not an approved public release. Third-party fonts retain their original licenses. The licensed software and documentation may be used under their stated terms; brand assets remain reserved. Making this private repository public requires release approval. Do not store confidential or customer documents here.
+This repository is a public release candidate, not a final production release. Software and original documentation use their respective open licenses; brand assets remain reserved. See [LICENSING.md](LICENSING.md). Third-party fonts retain their original licenses. macOS smoke tests passed; Linux and Windows compatibility and full PDF visual review have not yet been verified. Do not store confidential or customer documents here.
 
 Maintained by **IT-Service-International**.

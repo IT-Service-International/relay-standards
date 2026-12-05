@@ -12,6 +12,6 @@ Approved licensing model | 2026-12-05
 
 The MIT text is limited to the software scope above. It does not relicense documentation, fonts, third-party content or brand assets. CC BY 4.0 applies to original documentation content, not embedded logos, marks or third-party materials. Font licenses remain unchanged; review the individual notices and any redistribution conditions.
 
-This repository remains private pending final release approval. The approved licensing model does not authorize exposing confidential files or changing repository visibility. Relevant upstream rights and notices remain controlling.
+This repository is publicly accessible as an approved release candidate; final production release remains pending. The approved licensing model does not authorize exposing confidential files. Relevant upstream rights and notices remain controlling.
 
 Sources: [MIT](https://opensource.org/license/mit), [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode), [OFL](https://openfontlicense.org/).
