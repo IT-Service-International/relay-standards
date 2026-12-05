@@ -6,7 +6,7 @@
 - [x] Legacy command and overwrite protection tested
 - [x] Full font catalog, license notices and per-file manifest
 - [x] Internal templates kept separately
-- [ ] Confirm code and documentation distribution license with owner
+- [x] Confirm code and documentation distribution license with owner (All Rights Reserved; see LICENSE)
 - [ ] Review public brand identity, personal details and license notices
 - [ ] Review Noto Arabic upstream OFL copy and patched-glyph exclusions
 - [ ] Complete cross-platform validation and visual review of final publication
