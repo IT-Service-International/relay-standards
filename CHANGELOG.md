@@ -25,3 +25,7 @@
 
 - All 27 German documents are available in Markdown, HTML and PDF. English and Russian editions refreshed.
 - Total: 81 PDF editions. Four language editions remain pending.
+
+## Dutch catalogue completed - 2026-12-05
+
+- All 27 Dutch documents and individual PDFs completed. Total: 108 editions in EN, RU, DE and NL.

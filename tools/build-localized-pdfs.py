@@ -7,7 +7,10 @@ from urllib.parse import quote
 root=Path(__file__).resolve().parents[1]
 repo='https://github.com/IT-Service-International/relay-standards/blob/main/'
 sources=[root/'BRAND-BOOK.md',root/'README.md',root/'LICENSING.md',root/'RELEASE-CHECKLIST.md',root/'fonts/README.md',*sorted((root/'standards').glob('*.md')),*sorted((root/'docs').glob('*.md'))]
-parser=argparse.ArgumentParser();parser.add_argument('languages',nargs='+');parser.add_argument('--jobs',type=int,default=3);parser.add_argument('--available-only',action='store_true');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('languages',nargs='+');parser.add_argument('--jobs',type=int,default=3);parser.add_argument('--available-only',action='store_true');parser.add_argument('--document',action='append',default=[]);args=parser.parse_args()
+if args.document:
+ sources=[p for p in sources if p.relative_to(root).as_posix() in args.document]
+ if len(sources)!=len(set(args.document)):raise RuntimeError('Unknown document path')
 def render(task):
  src,lang=task
  rel=src.relative_to(root)

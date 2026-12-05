@@ -79,7 +79,7 @@ Original software: MIT · Documentation: CC BY 4.0 · Brand: reserved. See [lice
 
 ## Documentation portal
 
-[Portal instructions](docs/PORTAL.md) · [Catalogue source](portal/index.html). Public website: https://n0hup.nl/docs/standards/. Russian and German translations are available for the complete catalogue; English remains normative.
+[Portal instructions](docs/PORTAL.md) · [Catalogue source](portal/index.html). Public website: https://n0hup.nl/docs/standards/. The catalogue indicates translation coverage; English remains normative.
 
 ## Continuous integration
 

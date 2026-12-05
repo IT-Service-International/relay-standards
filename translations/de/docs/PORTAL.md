@@ -1,6 +1,6 @@
 # Dokumentationsportal
 
-Der statische Katalog enthält alle 16 Standards, Markenrichtlinien, Schriftkatalog, Installationsanleitung, Lizenzierung und Release-Links. Die Startseiten unterstützen sieben Sprachen (EN, RU, DE, NL, BE, AZ, AR); die englische Quelle ist maßgeblich. Russisch und Deutsch umfassen alle 27 Katalogdokumente. Die übrigen vier Sprachen verwenden den mit EN gekennzeichneten englischen Ersatztext. PDF-Ausgaben sind in den jeweiligen Artikeln verfügbar. Die Suche filtert Dokumenttitel und Quellpfade. Das Portal überträgt keine Suchdaten.
+Der statische Katalog enthält alle 16 Standards, Markenrichtlinien, Schriftkatalog, Installationsanleitung, Lizenzierung und Release-Links. Die Startseiten unterstützen sieben Sprachen (EN, RU, DE, NL, BE, AZ, AR); die englische Quelle ist maßgeblich. Der Katalog zeigt den Übersetzungsstand und kennzeichnet englischen Ersatztext mit EN. PDF-Ausgaben sind in den jeweiligen Artikeln verfügbar. Die Suche filtert Dokumenttitel und Quellpfade. Das Portal überträgt keine Suchdaten.
 
 Nach Änderungen an Markdown neu erstellen:
 

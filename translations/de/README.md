@@ -79,7 +79,7 @@ Originalsoftware: MIT · Dokumentation: CC BY 4.0 · Marke: Rechte vorbehalten. 
 
 ## Dokumentationsportal
 
-[Portalanleitung](docs/PORTAL.md) · [Katalogquelle](portal/index.html). Öffentliche Website: https://n0hup.nl/docs/standards/. Russische und deutsche Übersetzungen sind für den gesamten Katalog verfügbar; Englisch bleibt normativ.
+[Portalanleitung](docs/PORTAL.md) · [Katalogquelle](portal/index.html). Öffentliche Website: https://n0hup.nl/docs/standards/. Der Katalog zeigt den Übersetzungsstand; Englisch bleibt normativ.
 
 ## Kontinuierliche Integration
 
