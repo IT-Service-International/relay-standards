@@ -2,7 +2,7 @@
 
 # n0hup // RELAY | Standards & Conventions
 
-**Version 1.1 · Release candidate · Private repository**
+**Version 1.1 · Public release candidate**
 
 A unified framework for brand identity, open internet conventions, technical documentation and reproducible PDF publishing. Maintained by IT Service International.
 
@@ -71,6 +71,6 @@ The renderer checks font embedding before publication and refuses to overwrite e
 
 ## Governance
 
-This repository is a review candidate, not an approved public release. Third-party fonts retain their original licenses. Brand assets and project code/documentation require the applicable owner approval before external redistribution. Do not store confidential or customer documents here.
+This repository is a public release candidate, not a final production release. The project code, documentation and brand assets are All Rights Reserved; see [LICENSE](LICENSE). Third-party fonts retain their original licenses. macOS smoke tests passed; Linux and Windows compatibility and full PDF visual review have not yet been verified. Do not store confidential or customer documents here.
 
 Maintained by **IT-Service-International**.
