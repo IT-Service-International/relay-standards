@@ -1,6 +1,6 @@
 # Documentation portal
 
-The static catalogue contains all 16 standards, brand guidance, font catalogue, installation manual, licensing and release links. Landing pages support seven languages (EN, RU, DE, NL, BE, AZ, AR); source documents remain in English. Search filters document titles and source paths. The portal does not transmit search data.
+The static catalogue contains all 16 standards, brand guidance, font catalogue, installation manual, licensing and release links. Landing pages support seven languages (EN, RU, DE, NL, BE, AZ, AR); English is the normative source. Russian translations are available for all 27 catalogue documents; the other five non-English languages currently have localized navigation but English document fallback marked EN. PDF downloads remain English until separately translated and validated. Search filters document titles and source paths. The portal does not transmit search data.
 
 Rebuild after changing Markdown:
 

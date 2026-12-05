@@ -67,7 +67,8 @@ for rel in sorted(files):
         target = unquote(link.split("#", 1)[0])
         if not target or re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:", target):
             continue
-        require((f.parent / target).exists(), f"Broken link: {rel} -> {target}")
+        base = (root / Path(*rel.parts[2:])).parent if rel.parts[0] == "translations" and len(rel.parts) > 2 else f.parent
+        require((base / target).exists(), f"Broken link: {rel} -> {target}")
 
 if errors:
     print("\n".join(errors))
