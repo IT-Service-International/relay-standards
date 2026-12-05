@@ -16,13 +16,13 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           persist-credentials: false
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-liberation fonts-texgyre fontconfig
+          sudo apt-get install -y --no-install-recommends pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-liberation fonts-texgyre fontconfig lmodern
       - name: Verify structure, fonts and Markdown
         run: python3 tests/check_repository.py
       - name: Check Bash syntax
