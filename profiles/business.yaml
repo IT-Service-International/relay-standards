@@ -1,0 +1,11 @@
+pdf-engine: xelatex
+variables:
+  mainfont: "Arial"
+  monofont: "JetBrains Mono"
+  fontsize: 11pt
+  papersize: a4
+  geometry: margin=25mm
+  linestretch: 1.15
+  colorlinks: true
+  linkcolor: black
+  urlcolor: black

@@ -1,0 +1,18 @@
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{etoolbox}
+\definecolor{RelayGraphite}{HTML}{202124}
+\definecolor{RelayGreen}{HTML}{526B57}
+\AtBeginDocument{\color{RelayGraphite}}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-3.5ex plus -1ex minus -.2ex}{2.3ex plus .2ex}{\normalfont\bfseries\fontsize{16}{19}\selectfont\color{RelayGreen}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-3.25ex plus -1ex minus -.2ex}{1.5ex plus .2ex}{\normalfont\bfseries\fontsize{13}{16}\selectfont}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}{-3.25ex plus -1ex minus -.2ex}{1.5ex plus .2ex}{\normalfont\bfseries\fontsize{11}{13}\selectfont}}
+\patchcmd{\@maketitle}{\LARGE}{\fontsize{22}{26}\selectfont}{}{}
+\makeatother
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\footnotesize n0hup // RELAY}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[L]{\footnotesize n0hup // RELAY}\fancyfoot[R]{\thepage}\renewcommand{\headrulewidth}{0pt}}

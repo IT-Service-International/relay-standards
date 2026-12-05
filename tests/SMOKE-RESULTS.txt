@@ -1,0 +1,62 @@
+RelayDoc 1.1
+[OK] pandoc: /opt/homebrew/bin/pandoc
+[OK] xelatex: /Library/TeX/texbin/xelatex
+[OK] texlua: /Library/TeX/texbin/texlua
+[OK] glow
+[INFO] Body font availability is verified during rendering.
+business
+technical
+legal
+editorial
+terminal
+ENEXEH+ArialMT | embedded=YES
+IVVVEC+JetBrainsMono-Regular | embedded=YES
+LBQWVS+Arial-BoldMT | embedded=YES
+[OK] Embedded font resources verified
+Published: <test-temp>/business.pdf
+LBQWVS+Arial-BoldMT | embedded=YES
+IVVVEC+JetBrainsMono-Regular | embedded=YES
+ENEXEH+ArialMT | embedded=YES
+[OK] Embedded font resources verified
+ZXTKEB+ArialMT | embedded=YES
+SMZWQH+JetBrainsMono-Regular | embedded=YES
+ELMDBO+Arial-BoldMT | embedded=YES
+[OK] Embedded font resources verified
+Published: <test-temp>/technical.pdf
+ZXTKEB+ArialMT | embedded=YES
+ELMDBO+Arial-BoldMT | embedded=YES
+SMZWQH+JetBrainsMono-Regular | embedded=YES
+[OK] Embedded font resources verified
+ZXKCHM+JetBrainsMono-Regular | embedded=YES
+FKHELE+TimesNewRomanPSMT | embedded=YES
+XNVZUZ+TimesNewRomanPS-BoldMT | embedded=YES
+[OK] Embedded font resources verified
+Published: <test-temp>/legal.pdf
+XNVZUZ+TimesNewRomanPS-BoldMT | embedded=YES
+FKHELE+TimesNewRomanPSMT | embedded=YES
+ZXKCHM+JetBrainsMono-Regular | embedded=YES
+[OK] Embedded font resources verified
+BWPPBC+Palatino-Bold | embedded=YES
+AAWEYY+JetBrainsMono-Regular | embedded=YES
+LULSNC+Palatino-Roman | embedded=YES
+[OK] Embedded font resources verified
+Published: <test-temp>/editorial.pdf
+LULSNC+Palatino-Roman | embedded=YES
+AAWEYY+JetBrainsMono-Regular | embedded=YES
+BWPPBC+Palatino-Bold | embedded=YES
+[OK] Embedded font resources verified
+BRONWE+JetBrainsMono-Bold | embedded=YES
+XNFIPP+JetBrainsMono-Regular | embedded=YES
+[OK] Embedded font resources verified
+Published: <test-temp>/terminal.pdf
+BRONWE+JetBrainsMono-Bold | embedded=YES
+XNFIPP+JetBrainsMono-Regular | embedded=YES
+[OK] Embedded font resources verified
+ELIVUR+JetBrainsMono-Regular | embedded=YES
+TUEJGE+ArialMT | embedded=YES
+WLSKOR+Arial-BoldMT | embedded=YES
+[OK] Embedded font resources verified
+Published: <test-temp>/legacy.pdf
+Output already exists: <test-temp>/business.pdf
+Invalid profile
+[OK] All smoke tests passed

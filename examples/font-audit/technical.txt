@@ -1,0 +1,4 @@
+JSUMCK+Arial-BoldMT | embedded=YES
+WUHTTU+JetBrainsMono-Regular | embedded=YES
+KKNNCN+ArialMT | embedded=YES
+[OK] Embedded font resources verified

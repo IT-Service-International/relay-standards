@@ -1,0 +1,1802 @@
+[
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-Bold.otf",
+    "family": "IBM Plex Mono",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "27a69e26eb871f52431f45fef5e938acd45e752d9132faaf38aa4a045168b3b6"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-BoldItalic.otf",
+    "family": "IBM Plex Mono",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "f94a7d994e5aed3364744a9f9b047f1151a5bf69e380d2ff9abd4da51412f726"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-ExtraLight.otf",
+    "family": "IBM Plex Mono ExtLt",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "6fd089ee66a2e47bdc0ecc0b639436eaabe649ec5ae26eb5853e554b59cbaa26"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-ExtraLightItalic.otf",
+    "family": "IBM Plex Mono ExtLt",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "5bb0560dedda7dcd6a9ab4ab87da3dc3eb421b4c80ddfa392b37b037dc7d7fdc"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-Italic.otf",
+    "family": "IBM Plex Mono",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "71a52792168111d6ed4263151fee8a2de652bd3623846ac14ad9d4234294d119"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-Light.otf",
+    "family": "IBM Plex Mono Light",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "49d8ea0f0d71b9a9940caa2755a514d9102ec4b400872477749e321aac57659f"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-LightItalic.otf",
+    "family": "IBM Plex Mono Light",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "5f0435dbc2824320f4924183ea2a8f82001bc1a58108cd1a564adfeb7f523d8a"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-Medium.otf",
+    "family": "IBM Plex Mono Medm",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "f7db820bddfbf7fce52946e69fee89a150938d401d82850cdf975b2c4c31b97b"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-MediumItalic.otf",
+    "family": "IBM Plex Mono Medm",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "4b9c48c631b3c19a6aae806558003596679bcf50ac3e28310f14edf226e8822e"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-Regular.otf",
+    "family": "IBM Plex Mono",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "372fe8f8a459baef84ee346b0a478084e80c46bd299a0c27bcb0f3412f5a9d28"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-SemiBold.otf",
+    "family": "IBM Plex Mono SmBld",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "bc63f5550b440d5edd4da15c4740e7468d2064a72f5509aca55348f930588267"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-SemiBoldItalic.otf",
+    "family": "IBM Plex Mono SmBld",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "922357997a7bd3232c4fe78c7ed76919947adf20dd3c2ca8fe394397052b9174"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-Text.otf",
+    "family": "IBM Plex Mono Text",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "97221e03fc810d8a21ecf181589f58d63821a1501874fac97eccb92686913bf4"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-TextItalic.otf",
+    "family": "IBM Plex Mono Text",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "bd3873dfc6cca508972f2b624559f9cd9f442eb72fc5a6e90113c23021a9078a"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-Thin.otf",
+    "family": "IBM Plex Mono Thin",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "c98f0eb6f13e6f16e7e2762ceb0505f6b8d1722582756166c8936b1199f3568f"
+  },
+  {
+    "directory": "IBMPlexMono",
+    "file": "IBMPlexMono-ThinItalic.otf",
+    "family": "IBM Plex Mono Thin",
+    "version": "Version 2.005",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "c23201010625a274ada576b4a209c0eb270a37a2c2a55f06bf31dc64cf3c2a92"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-Bold.otf",
+    "family": "IBM Plex Sans",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "ccc611754dfd57859d66e75cd530e3d23aa94bba1a6ce34913ee6d98818b4899"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-BoldItalic.otf",
+    "family": "IBM Plex Sans",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "ca79a477072cd68cfd97977929a12b469b4db01f523a479da80202e3a80df2eb"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-ExtraLight.otf",
+    "family": "IBM Plex Sans ExtLt",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "ba1e0d00f1f856ce5d83770c6ee1519ac5d244a1303aeaf78faf3e5943448313"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-ExtraLightItalic.otf",
+    "family": "IBM Plex Sans ExtLt",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "66634d7a57655e4af7ee334659949a365aeeed00f0a6c217681a61e42ab974ad"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-Italic.otf",
+    "family": "IBM Plex Sans",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "d53c7dd829098aba22956eb51d502d5df459b3b241827fc6c05ecfa3c4578f35"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-Light.otf",
+    "family": "IBM Plex Sans Light",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "e5ed1f100161ff404f82334f7e1a6372bb698de9aafe673caef5f0f2759b5c21"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-LightItalic.otf",
+    "family": "IBM Plex Sans Light",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "294bb70ae695edb1ad4d07c4ca97e12af909d46d5d494c24137a8c8446280eed"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-Medium.otf",
+    "family": "IBM Plex Sans Medm",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "4ecb017078a66f7e5f9a3ae76e2112ecc78a95ea7c505bc2a8feb688a86e2a29"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-MediumItalic.otf",
+    "family": "IBM Plex Sans Medm",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "386277868893c0c53a2de05cfe15ec999434c902f1c8df70db6bb89365ab5dd3"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-Regular.otf",
+    "family": "IBM Plex Sans",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "ddbbb4cf24c2d4297cb9ba36dd00c27cea3e9065bfb1777809c49ae18809da93"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-SemiBold.otf",
+    "family": "IBM Plex Sans SmBld",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "fd84d59cdcd3139e0ab3cf477b0abd3ba9f4aae2b58d10ca6b1bfa64abad046f"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-SemiBoldItalic.otf",
+    "family": "IBM Plex Sans SmBld",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "c737a2d3c8565046ae857bf609bcd3c81a1103e12ff0364983cdbdb4606f4051"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-Text.otf",
+    "family": "IBM Plex Sans Text",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "366330c77400ed68b374db348d4365389a177c4376596958ab6ac6875b1b93e1"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-TextItalic.otf",
+    "family": "IBM Plex Sans Text",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "d941289e62fc1b29d0ee09d9de2e483e5dfabfcafa60284c1ebf02dcaeb388ac"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-Thin.otf",
+    "family": "IBM Plex Sans Thin",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "392f1e5580112e2851a23dd61aef2340faf36671156e3d6dd7ed3681b862ae8e"
+  },
+  {
+    "directory": "IBMPlexSans",
+    "file": "IBMPlexSans-ThinItalic.otf",
+    "family": "IBM Plex Sans Thin",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "65c8291bf48b4dbdab19fc2405da6c097f0c58dc108353db74886225adc2d3c3"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-Bold.otf",
+    "family": "IBM Plex Serif",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "d1f84bef08b08400c45db0bd937e6014953f2561e8f140ec7a747484d8b1e56c"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-BoldItalic.otf",
+    "family": "IBM Plex Serif",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "977d902a36ad0ddd0e363241115a5da0ce807177b2a40d3430b870592583b7ca"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-ExtraLight.otf",
+    "family": "IBM Plex Serif ExtLt",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "f7acb5a95262de6c8c9008b2447997074fe9eab2bc325954279a479333e18967"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-ExtraLightItalic.otf",
+    "family": "IBM Plex Serif ExtLt",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "dd69f6559cfd9004f7fee8926185e60b175a26185939936dbfede41f8fec6313"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-Italic.otf",
+    "family": "IBM Plex Serif",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "cf47ee3d19497d67f73a20578a8ab915cbfc107b68c07197b8bf4e1f0af47df0"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-Light.otf",
+    "family": "IBM Plex Serif Light",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "514ece8ab505f5c4a74fe461d3c38f9ab4564683630094b51d0ca9c12a62f7df"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-LightItalic.otf",
+    "family": "IBM Plex Serif Light",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "d5517decd762fda26df2dddca247d3c06f5b6e33cee223c278ed445b618c67a3"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-Medium.otf",
+    "family": "IBM Plex Serif Medm",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "065305a103781656f97dcc2ee4bcc8aa6029dd1122c105e7d2a2160723c515b3"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-MediumItalic.otf",
+    "family": "IBM Plex Serif Medm",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "bcaf7c6a00f5544ef41e26f430cf7518a87dca7f04a57e90d19dfe627beab330"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-Regular.otf",
+    "family": "IBM Plex Serif",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "7c4b1adfb874ac4190cc8cb68c2dd282e7a73f8ac6c7822d98bd89b9a534633e"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-SemiBold.otf",
+    "family": "IBM Plex Serif SmBld",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "29d941f404fbf9393d64ad8ea1868aa7bac1f53855356e131fe778de3427331e"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-SemiBoldItalic.otf",
+    "family": "IBM Plex Serif SmBld",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "736667d5382b26c3789b584546396087473de284e11574d3491a2249859ea308"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-Text.otf",
+    "family": "IBM Plex Serif Text",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "0219f97cfe7182fa5b421cfa1187133054c7f8721612926fceeaaedc43cc8068"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-TextItalic.otf",
+    "family": "IBM Plex Serif Text",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "2ef6b275d58f1a642c40e13ee795d1aac5d6379f2e6ff00d4928b03978977a28"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-Thin.otf",
+    "family": "IBM Plex Serif Thin",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "90d763fba98fe304ab7c7ed8e35aa7a1de9e7b08753dee201c0e2823d2ac8992"
+  },
+  {
+    "directory": "IBMPlexSerif",
+    "file": "IBMPlexSerif-ThinItalic.otf",
+    "family": "IBM Plex Serif Thin",
+    "version": "Version 3.006",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "f345a2347e6a22a82cbc6ec8cd06e4b844e2c9d72e8a357372d9b2cc9ad41a42"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-Bold.otf",
+    "family": "IBM Plex Sans Cond",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "f86f55f1a601ee355d196a5d07dbde660b865a6438272e1b1bdc08918024ecbe"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-BoldItalic.otf",
+    "family": "IBM Plex Sans Cond",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "2d9266fc376f07e1cb649803ad3fd54496a3d806a7fbefc7828c9060930a24c9"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-ExtraLight.otf",
+    "family": "IBM Plex Sans Cond ExtLt",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "484ac2df7d0a561dbbaea5a4e477691e9461f8ce4e0a708f6eb92ba54766c876"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-ExtraLightItalic.otf",
+    "family": "IBM Plex Sans Cond ExtLt",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "5d064d4c972902ea98f4aa89a4e1139660686eed46183c4beb1b7d3d540dd5e8"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-Italic.otf",
+    "family": "IBM Plex Sans Cond",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "089d2c3959bd207ebf0710afa24d9944018a400632098ead11912ecb99ee116c"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-Light.otf",
+    "family": "IBM Plex Sans Cond Light",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "f50bde2f98400242753b28f0e7ada70b479eb70c690eb4c4189b43d73541c2df"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-LightItalic.otf",
+    "family": "IBM Plex Sans Cond Light",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "c7cb4441aee2fe93e0524fa707eaca909a4e00ac9b6b809ef60aeae512ba29de"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-Medium.otf",
+    "family": "IBM Plex Sans Cond Medm",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "f345d2e26fce28690188b9f1843ad4cc12b1462e75c4d0ec341f300ae3e03cee"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-MediumItalic.otf",
+    "family": "IBM Plex Sans Cond Medm",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "9025cb1f7f680911b36d9fb86b192c5f3db30c72fbca62c007aac969f83aa194"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-Regular.otf",
+    "family": "IBM Plex Sans Cond",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "7709738d3bc65d24b290ac39a9d6de2428bfb21d17bfbf6dc6dc331e48835b88"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-SemiBold.otf",
+    "family": "IBM Plex Sans Cond SmBld",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "0087691c846a5c5f00546e4bf793e4ce3f78449ea03fab08fd164d734f54a359"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-SemiBoldItalic.otf",
+    "family": "IBM Plex Sans Cond SmBld",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "8744b5a21a08812595d97df712a16fc6c78e0ff1f4ce29065236a5b1379d206f"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-Text.otf",
+    "family": "IBM Plex Sans Cond Text",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "69e783cd1092fa2af1ad437f0df6c285b0c025c8a208cba89364e02754049ba8"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-TextItalic.otf",
+    "family": "IBM Plex Sans Cond Text",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "841211b6875bdacc02cbb3abaa37d907d97f4f404fe7d80c79104738b85db9fc"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-Thin.otf",
+    "family": "IBM Plex Sans Cond Thin",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "1177333141bc62b930de802e9d17c5da806df888a960f835eca5a115b574a2a7"
+  },
+  {
+    "directory": "IBMPlexSansCondensed",
+    "file": "IBMPlexSansCondensed-ThinItalic.otf",
+    "family": "IBM Plex Sans Cond Thin",
+    "version": "Version 3.001",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "5ca6fc3db9d4aa3190949ca49b9a5ce9f5a137bc6b55d7065849aab84ea3a864"
+  },
+  {
+    "directory": "IBMPlexMath",
+    "file": "IBMPlexMath-Regular.otf",
+    "family": "IBM Plex Math",
+    "version": "Version 1.000",
+    "license": "OFL-1.1",
+    "source": "https://github.com/IBM/plex",
+    "fsType": 0,
+    "sha256": "55b36d7d83fe8d319c02bb0dc63749e12a96c910c3aab4e7aaa18b7c176e4d2a"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-Black.otf",
+    "family": "Inter Black",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "da79284ab25b9630e62d967d84fe1c3a1766fa2d7eb39314849ceb3b0759c362"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-BlackItalic.otf",
+    "family": "Inter Black",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "54302c38cf020111ea06deaa137ba0c17b703d0f8acf0a5cd37f054c09f11c51"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-Bold.otf",
+    "family": "Inter",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-BoldItalic.otf",
+    "family": "Inter",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "84e07cd77951a855c668f71e63af261f42d019dc80e963326b4c560b1fca8dcd"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-ExtraBold.otf",
+    "family": "Inter ExtraBold",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "db2643a54b9c2492e99cd70f73702906d1677aedde969f63bffd4cbc3789ad6d"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-ExtraBoldItalic.otf",
+    "family": "Inter ExtraBold",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "8ca47cd667caebb133732d7f4d50022385d9d27c23a272b9520afc841ae75c70"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-ExtraLight.otf",
+    "family": "Inter ExtraLight",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "09c80155d69174316313b9b81eabacea453aa76817f8fd4be9c3c263034b67f9"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-ExtraLightItalic.otf",
+    "family": "Inter ExtraLight",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "192a8080af58199aa5954ccf254ed44ffd8b09944807d8f2010b9b36f4343818"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-Italic.otf",
+    "family": "Inter",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "3bdf49f72ad2f2959a2619ceef700784504f6d17f502e2e2bc6edce5d43ca631"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-Light.otf",
+    "family": "Inter Light",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "0817fd071377740a8e1cba673baf2c726ef5e5c4e6e0962c6e5bdc096329586d"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-LightItalic.otf",
+    "family": "Inter Light",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "8a82ddbbea502c53257e021de334990f3db64b4d78b03abbb713e405603188d0"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-Medium.otf",
+    "family": "Inter Medium",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "6c222ed2c3660524dd0c14fb745e00fee65c5361ab28f60fba6730bf4e648763"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-MediumItalic.otf",
+    "family": "Inter Medium",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "e19606d43736c84eae63cd4934d9d877e36bc615a8e0bcfc98d87fb037b9826f"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-Regular.otf",
+    "family": "Inter",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "d4f2b9e148059a15f014cb0f0b8fea8cd11bfa447dd483bedf1b0adc0e2ba799"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-SemiBold.otf",
+    "family": "Inter SemiBold",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "0a4d30778fa2dc239368d90fd854b88b27e7ede737450da72686a90eca66f02c"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-SemiBoldItalic.otf",
+    "family": "Inter SemiBold",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "a350102650a86612efa66e0291315dba24be43e1f3716359c17d365376bea11e"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-Thin.otf",
+    "family": "Inter Thin",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "cac20f7a0c98f45770b098f3eea4bbf5ca020f91602ae119342198dfca14107c"
+  },
+  {
+    "directory": "Inter",
+    "file": "Inter-ThinItalic.otf",
+    "family": "Inter Thin",
+    "version": "Version 4.001;git-9221beed3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/rsms/inter",
+    "fsType": 0,
+    "sha256": "d33dd9cdf84781e35accad58086a13b494cfac33f35d2eca697579a11a86b6f5"
+  },
+  {
+    "directory": "SourceSans3",
+    "file": "SourceSans3-Italic[wght].ttf",
+    "family": "Source Sans 3 ExtraLight",
+    "version": "Version 3.052;hotconv 1.1.0;makeotfexe 2.6.0",
+    "license": "OFL-1.1",
+    "source": "https://github.com/adobe-fonts/source-sans",
+    "fsType": 0,
+    "sha256": "39e3ab05ccd7cb94907c31005bb5bec1d5432f0b096a2b782976e217a540eb6c"
+  },
+  {
+    "directory": "SourceSans3",
+    "file": "SourceSans3[wght].ttf",
+    "family": "Source Sans 3 ExtraLight",
+    "version": "Version 3.052;hotconv 1.1.0;makeotfexe 2.6.0",
+    "license": "OFL-1.1",
+    "source": "https://github.com/adobe-fonts/source-sans",
+    "fsType": 0,
+    "sha256": "042fe2cc0b933e328410d7acbd0aa6a1873dca5aef81875f4bc214b08825c7b9"
+  },
+  {
+    "directory": "SourceSerif4",
+    "file": "SourceSerif4-Italic[opsz,wght].ttf",
+    "family": "Source Serif 4",
+    "version": "Version 4.004;hotconv 1.0.116;makeotfexe 2.5.65601",
+    "license": "OFL-1.1",
+    "source": "https://github.com/adobe-fonts/source-serif",
+    "fsType": 0,
+    "sha256": "15fbc7e4679489a501998c3669272637a6646388ef7e4bd77eebb5bf967a1f42"
+  },
+  {
+    "directory": "SourceSerif4",
+    "file": "SourceSerif4[opsz,wght].ttf",
+    "family": "Source Serif 4",
+    "version": "Version 4.004;hotconv 1.0.116;makeotfexe 2.5.65601",
+    "license": "OFL-1.1",
+    "source": "https://github.com/adobe-fonts/source-serif",
+    "fsType": 0,
+    "sha256": "97b2d4da6e3cb494b5a1e66ae176914d852ccabef49e0c02c0df25f3e39aca0b"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-Black.ttf",
+    "family": "Noto Sans Black",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "1da579074c6b238cd77c4b19d3c56c597bdedc764fa9459de1d4ef3f72ee1f83"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-BlackItalic.ttf",
+    "family": "Noto Sans Black",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "21b3815e240ad7e185d70d9eed8331ae3680ec7f394a64ed447173cc2ee08d10"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-Bold.ttf",
+    "family": "Noto Sans",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "87cb2d84472a7d66da659ee47b6cdb9552326e8c128245231f191b6ac72529d9"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-BoldItalic.ttf",
+    "family": "Noto Sans",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "3d367743f371f28671d2764e911a53d7c20ec9b6aa8791d059e7090389fc52a5"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-Condensed.ttf",
+    "family": "Noto Sans Condensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "fc6a78cf976a01ccd005c62ae0c64136d4768ba305841911169c5a2f51cd5404"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedBlack.ttf",
+    "family": "Noto Sans Condensed Black",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "0b4aac4bdcb9576c535aa0ef71baf41b398a478bfe0a69feb7cbfb1a6f394088"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedBlackItalic.ttf",
+    "family": "Noto Sans Condensed Black",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "a5484974f14c8b7e95f72e9b6c00916cbaa55da02077967f5ee38b6f618d1ebb"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedBold.ttf",
+    "family": "Noto Sans Condensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "3d07c9a3b52211e579de0a08447bf7cddc312ec9fa09a09c36d81eaa92d4bef3"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedBoldItalic.ttf",
+    "family": "Noto Sans Condensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "a0c93ef76fe4d9ad78afeb697c5af7d3b73df79212a8f1dc4206b12b7e3c7bf0"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedExtraBold.ttf",
+    "family": "Noto Sans Condensed ExtraBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "c16d368645c5a2fd45bbeb3cdfeb3321250829d6bcb0f0050d9e10e764843d15"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedExtraBoldItalic.ttf",
+    "family": "Noto Sans Condensed ExtraBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "dba6e5782fb0c0adc14c84a1061e9a54907c1b252ea12d5909d64363bf6c6d66"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedExtraLight.ttf",
+    "family": "Noto Sans Condensed ExtraLight",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "980064f29442ab9af3df789da9b29f6cbdd3ccfc7c79269f7c1640d23f8d071c"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedExtraLightItalic.ttf",
+    "family": "Noto Sans Condensed ExtraLight",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "e3e90af986ea8eeb08e1b77191cc41d52e3094dbbb9b79bd857e51413ad3c79c"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedItalic.ttf",
+    "family": "Noto Sans Condensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "da4a8c8ecd2b3047e9af67e418fad0a4f72df64e06ac8c4f925380cccff0cd4c"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedLight.ttf",
+    "family": "Noto Sans Condensed Light",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "1f06f1f34601f1081df7562f2af0d532140c15fcf457d847ab976c602bc02dfa"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedLightItalic.ttf",
+    "family": "Noto Sans Condensed Light",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "04c01813fdf89de2111e97b4cec429be365046e7b141c0370af63da887c09403"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedMedium.ttf",
+    "family": "Noto Sans Condensed Medium",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "f77b058861b9e63d18782e46787f6570a7968aacdf299cbd481a998658a71876"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedMediumItalic.ttf",
+    "family": "Noto Sans Condensed Medium",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "add45daab140733604f61f9215ebe266fe088935fac9b5df274b4ed7883027f2"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedSemiBold.ttf",
+    "family": "Noto Sans Condensed SemiBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "b41ecd0838ecd17b706432a01c0d63f8bf977d851cc2cf37242324233edb9294"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedSemiBoldItalic.ttf",
+    "family": "Noto Sans Condensed SemiBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "99ffd9a9d4888a999d90067e5492d4528fdcf2ab922a4d81aaa793a60c69cada"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedThin.ttf",
+    "family": "Noto Sans Condensed Thin",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "7449799078a371a75df7ab9fddd8347aa04e59219956ab1be1d811106d030602"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-CondensedThinItalic.ttf",
+    "family": "Noto Sans Condensed Thin",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "910fb0058eeb7b9130f98ca998b0412693635ea9924a53753178ba1b324c10eb"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraBold.ttf",
+    "family": "Noto Sans ExtraBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "ec27e0c1c09982cf293276c66f620a07b49f222eca3e62c447840a663c7a4599"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraBoldItalic.ttf",
+    "family": "Noto Sans ExtraBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "dca31bdff5bb539ddf9aafcfcf63ae41cc3df5e811a2a45639a907096c05340e"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensed.ttf",
+    "family": "Noto Sans ExtraCondensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "a97f14e0d3ed8e78a392b438a4a4d7ff5b71b80ac656d34f6af403c46d009bc0"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedBlack.ttf",
+    "family": "Noto Sans ExtraCondensed Black",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "4129b1b69ba06f71788b949e2d8f260ecba4f56412e66e662f903a91bb09b788"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedBlackItalic.ttf",
+    "family": "Noto Sans ExtraCondensed Black",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "1138ed7621910faa17054f1e7af6049346df8ab3218cad3801d5b88dbbce9c01"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedBold.ttf",
+    "family": "Noto Sans ExtraCondensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "6557ab3033b1bfb42882484b15e9f802731354d9c222b6abd884488061ce8be3"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedBoldItalic.ttf",
+    "family": "Noto Sans ExtraCondensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "2712211d203dd77ac0e948b280542e64dbd845a360fdda37f82362b155aa8c7d"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedExtraBold.ttf",
+    "family": "Noto Sans ExtraCondensed ExtraBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "771eadab54229ab1e2413ef737e83d4fafd3f731e031931041f0d3f156177bb0"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedExtraBoldItalic.ttf",
+    "family": "Noto Sans ExtraCondensed ExtraBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "35f11550f5d2f6b50c9bf895d3707b7da187067e7faebc007677f4a3773a9dea"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedExtraLight.ttf",
+    "family": "Noto Sans ExtraCondensed ExtraLight",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "700ba092cf8479fcbd0af935fd6224ea9520f88890e09a3ca5ea2e966afd4ea9"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedExtraLightItalic.ttf",
+    "family": "Noto Sans ExtraCondensed ExtraLight",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "6561ade74348797fa2455ec6d5396f5cbe4cce09488298ca041a84ab13ac9c74"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedItalic.ttf",
+    "family": "Noto Sans ExtraCondensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "4cf3d8ca0aac5534a641af3b1bf6c21c1e4a4aa88a03aaa865eb0f3e2d8eee06"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedLight.ttf",
+    "family": "Noto Sans ExtraCondensed Light",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "8c48ffb678a6c18d47baf405175dff6a073f2a5bea115e44f5545030d0e7b6b0"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedLightItalic.ttf",
+    "family": "Noto Sans ExtraCondensed Light",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "9ad1e73d0116d360a42b3ade61f2f8f5c559b786a03c358a37806568e44523e6"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedMedium.ttf",
+    "family": "Noto Sans ExtraCondensed Medium",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "a8abe07096e5b136c5816f81ee7e20222686ea596f7ae380915a74c23a262dbd"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedMediumItalic.ttf",
+    "family": "Noto Sans ExtraCondensed Medium",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "ed44d389fbe1ff1ff4083ae56fb1869aad30075b87fd74955d17e54609889f68"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedSemiBold.ttf",
+    "family": "Noto Sans ExtraCondensed SemiBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "ef18db173ebb2c5ed03fe4688289127b335a48f4c0d8b75f6a6f08fb6902b821"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedSemiBoldItalic.ttf",
+    "family": "Noto Sans ExtraCondensed SemiBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "c1f89dad331b15a2ee1c1b99d80a43dd1ee7c9fe6334fa9bb23373c1eb2ae7a3"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedThin.ttf",
+    "family": "Noto Sans ExtraCondensed Thin",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "5db5e07e4e730a52f2656985311bed51462af2fcdad7b0b9079928aa9faf3f5c"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraCondensedThinItalic.ttf",
+    "family": "Noto Sans ExtraCondensed Thin",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "2a5f0a8e319069b34295590f60edb16f73566612391a6dbb05e71979d581c15f"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraLight.ttf",
+    "family": "Noto Sans ExtraLight",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "f745b75f9c62d86208966116e2dfef27442358359706a4f4c6026cd692c3073e"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ExtraLightItalic.ttf",
+    "family": "Noto Sans ExtraLight",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "416e355ca5e6a43410a38537012e1caeb28a8898284aee074d0593427326e6d2"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-Italic.ttf",
+    "family": "Noto Sans",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "678288f868807d4d64a6f3b51466871d117d915780381ce9d0ed4b3bcbd06d37"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-Italic[wdth,wght].ttf",
+    "family": "Noto Sans",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "0c9c7620381d710ac16269b1f1756f9ee05fa4c3bf7293ff04ef6723fcddbe9f"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-Light.ttf",
+    "family": "Noto Sans Light",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "8897d5cba2567d06d437b1de90b65d37ea4c4b40db6b8979ea26d8789ce6e030"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-LightItalic.ttf",
+    "family": "Noto Sans Light",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "ad3012e341f196abf83dc2c680a0ee70917f505135b8662b37d5ed5c020a0a8c"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-Medium.ttf",
+    "family": "Noto Sans Medium",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "220e74546aee1b9a17cd50025dd917a064d0224e653f562287446c2328e4160b"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-MediumItalic.ttf",
+    "family": "Noto Sans Medium",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "52e3470eace3028fd4a979f71ba4ffbb97b743934e28618174d92afaeafc7436"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-Regular.ttf",
+    "family": "Noto Sans",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "f3961a9cde016d41a4879aecda1474d3a36d6bf54fa0e4643de029cc2248b0e8"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiBold.ttf",
+    "family": "Noto Sans SemiBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "a7af8d4a11e8e49fea9a19786a6469210b512cd4061413e8036bdd2425722795"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiBoldItalic.ttf",
+    "family": "Noto Sans SemiBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "09623e226b5c1a9dc4054a6285f811f4cf04c949ec1469142cfe3abaf9757b61"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensed.ttf",
+    "family": "Noto Sans SemiCondensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "502ac6468c79fb85d181cff3048a9fc8a6f46213e74187c4b13ee74c01bc40a6"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedBlack.ttf",
+    "family": "Noto Sans SemiCondensed Black",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "35f51f20bde8968168baac3eba93134860d4b99b756432185635c46cee0fb39a"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedBlackItalic.ttf",
+    "family": "Noto Sans SemiCondensed Black",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "4dc3333ba8b1edbaedd9aa25239f8ae5bad6029344126a14fda1d99ff04f7a98"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedBold.ttf",
+    "family": "Noto Sans SemiCondensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "93c02854b81cacd910f24cef1fabadd1753ff5abb66ce0117f7aff57d6112788"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedBoldItalic.ttf",
+    "family": "Noto Sans SemiCondensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "e8d8eec5c9d48c7337fd54c936d04e0d59aec92dfeab3991178a7ec45eeb5457"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedExtraBold.ttf",
+    "family": "Noto Sans SemiCondensed ExtraBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "65d3c8993355409d66ce65856dbb42f89452fbcb2f6eabef86385c98d787bb60"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedExtraBoldItalic.ttf",
+    "family": "Noto Sans SemiCondensed ExtraBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "5ca663ea149f52defbcdb0986396b97aef6c4ee6d90a7f7ce8b88e6b499e67db"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedExtraLight.ttf",
+    "family": "Noto Sans SemiCondensed ExtraLight",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "79c7f1f7855c7142570071aa929e374af52d5d7b5c7244ef79c6f0e39f536c50"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedExtraLightItalic.ttf",
+    "family": "Noto Sans SemiCondensed ExtraLight",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "cd5c44fde7095551a8c089121d904ab0e26d829ee1014a3d3c6d99874b570c2b"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedItalic.ttf",
+    "family": "Noto Sans SemiCondensed",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "bfab838ff5d62a889db697fe9cbdc01a197620b21fb1a75b53b8eb93042852d7"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedLight.ttf",
+    "family": "Noto Sans SemiCondensed Light",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "75fc86bc3bc2d305c2dc00fcfb5829a39a65fa65b0cc8892d0a8817ea128ebbc"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedLightItalic.ttf",
+    "family": "Noto Sans SemiCondensed Light",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "98ee25326e7afa54b444e74abc86c3ed36e74b52814d477d8a392f04fa813188"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedMedium.ttf",
+    "family": "Noto Sans SemiCondensed Medium",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "898eee21278274c94124e7dd67bb27aa407bada6cbdedc8f2fd27777406680d9"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedMediumItalic.ttf",
+    "family": "Noto Sans SemiCondensed Medium",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "f8a235849c39067bae9c502ebcc933a73497d2796015213210c892a8c2b14c30"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedSemiBold.ttf",
+    "family": "Noto Sans SemiCondensed SemiBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "a0f3bb1563c1e9a5694e6b83193bc8fa0812302fae518af6eeb5c3b826f25556"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedSemiBoldItalic.ttf",
+    "family": "Noto Sans SemiCondensed SemiBold",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "cfb2602dafc2bedc84e2da88a942eed0634a0ecd876fcc559bcd1f25a1bf0fda"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedThin.ttf",
+    "family": "Noto Sans SemiCondensed Thin",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "eb0b257902327ec7474ef8a973a551e2dc10e052e9738f637248e37e26baaf65"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-SemiCondensedThinItalic.ttf",
+    "family": "Noto Sans SemiCondensed Thin",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "d732b24dbfc48562b611589e72ef88ce53a95925d830afa1fa020fc4bdfc6286"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-Thin.ttf",
+    "family": "Noto Sans Thin",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "8f03719b9e568cebe1b0b601968bfa419caec1b20c926e38bff6e6b78ae79777"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans-ThinItalic.ttf",
+    "family": "Noto Sans Thin",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "3f4b81d14df85bbe289b7f676f9ee03f388cb4997c080164e64cff1755c79bea"
+  },
+  {
+    "directory": "NotoSans",
+    "file": "NotoSans[wdth,wght].ttf",
+    "family": "Noto Sans",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "511cc04b442ffcc3b24d65c2cc780bdffaf482b20ba0aebdc8f27b37017ff0f5"
+  },
+  {
+    "directory": "NotoSerif",
+    "file": "NotoSerif-Italic[wdth,wght].ttf",
+    "family": "Noto Serif",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "e5c3ade5b59b3af8c48c24915580cab99f083bd728a81c343741fc09a0c76c9f"
+  },
+  {
+    "directory": "NotoSerif",
+    "file": "NotoSerif[wdth,wght].ttf",
+    "family": "Noto Serif",
+    "version": "Version 2.015",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/latin-greek-cyrillic",
+    "fsType": 0,
+    "sha256": "8918809882ffe61eb32baf3f4b3420fda6c022f2219b1b0272755d70ecabc7de"
+  },
+  {
+    "directory": "NotoSansArabic",
+    "file": "NotoSansArabic[wdth,wght].ttf",
+    "family": "Noto Sans Arabic",
+    "version": "Version 2.012",
+    "license": "OFL-1.1",
+    "source": "https://github.com/notofonts/arabic",
+    "fsType": 0,
+    "sha256": "63111b5b2e074dd48cc67692e0a2726d86ee94c1c37fe8598257b7b4e87e869e"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-Bold.ttf",
+    "family": "JetBrains Mono",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "5590990c82e097397517f275f430af4546e1c45cff408bde4255dad142479dcb"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-BoldItalic.ttf",
+    "family": "JetBrains Mono",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "4039d5ce0ed225bf9c8b2c8c6436290ae2f356b7e90d70fa666227238324aa3b"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-ExtraBold.ttf",
+    "family": "JetBrains Mono ExtraBold",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "8e501d3a6a883e83ea4f7852804fb0894cebdd67751bb1006b37a476cef34cd6"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-ExtraBoldItalic.ttf",
+    "family": "JetBrains Mono ExtraBold",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "ec3a860fa87d0a3b1451277d1c2f3072f5ba19d2367aec54f7169d5710872610"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-ExtraLight.ttf",
+    "family": "JetBrains Mono ExtraLight",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "8391e7ec13e8ba758c1838f56bccd973228ccf4dc74aa5bffe9525b9147b12f8"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-ExtraLightItalic.ttf",
+    "family": "JetBrains Mono ExtraLight",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "3c7fee57538f18b61cc5f0784a8133fe5ee95feb41f633e8f6f7ef609e6207ec"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-Italic.ttf",
+    "family": "JetBrains Mono",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "9d0a1f7a708e6af183f1193b7e81d40da294f5c67682c085d8401c60aac8ded4"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-Light.ttf",
+    "family": "JetBrains Mono Light",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "60c18d7dd58d81b3bbd12e8ce32744a8771bfe2b5280574082b0eaed46c60d24"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-LightItalic.ttf",
+    "family": "JetBrains Mono Light",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "18ffadb91fa711b45feae027ddfd561e7f97ace805ec4baf9905046cf450befb"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-Medium.ttf",
+    "family": "JetBrains Mono Medium",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "31c92d01a8a08528b718a43addf0ad3df0af2ca4b7b3290a452f70f358e14d3d"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-MediumItalic.ttf",
+    "family": "JetBrains Mono Medium",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "4477fda6bd472ef96b11bc1083370f7fc3ff427bdc807e682ced5819e3dee9df"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-Regular.ttf",
+    "family": "JetBrains Mono",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-SemiBold.ttf",
+    "family": "JetBrains Mono SemiBold",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "1b3bfa1ed5665a4ce3f9feb68d2d4e40e70bf8b4b7d9a3edd418f321b4e166a0"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-SemiBoldItalic.ttf",
+    "family": "JetBrains Mono SemiBold",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "3b3000507a7285872395ddbb4e53a28f07910dbf494fb0d5e1421dd60b5d8436"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-Thin.ttf",
+    "family": "JetBrains Mono Thin",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "0756e8e8cf1d65fa7519776764479b3973efb15af4f419d5d7274dc27ae1b702"
+  },
+  {
+    "directory": "JetBrainsMono",
+    "file": "JetBrainsMono-ThinItalic.ttf",
+    "family": "JetBrains Mono Thin",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)",
+    "license": "OFL-1.1",
+    "source": "https://github.com/JetBrains/JetBrainsMono",
+    "fsType": 0,
+    "sha256": "ebcdd13119b6beb7457e2f76b31094cb8cf1108e567030f8402b24dde018e76a"
+  }
+]

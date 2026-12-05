@@ -1,0 +1,4 @@
+QEKSCF+TimesNewRomanPSMT | embedded=YES
+PQMSAU+JetBrainsMono-Regular | embedded=YES
+VCTKAV+TimesNewRomanPS-BoldMT | embedded=YES
+[OK] Embedded font resources verified

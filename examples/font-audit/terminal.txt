@@ -1,0 +1,3 @@
+FKBHLK+JetBrainsMono-Bold | embedded=YES
+RUPDVO+JetBrainsMono-Regular | embedded=YES
+[OK] Embedded font resources verified

@@ -1,0 +1,4 @@
+VCGZAI+JetBrainsMono-Regular | embedded=YES
+XBYFNK+Palatino-Bold | embedded=YES
+ZISVMT+Palatino-Roman | embedded=YES
+[OK] Embedded font resources verified

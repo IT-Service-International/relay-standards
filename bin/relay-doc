@@ -1,0 +1,94 @@
+#!/bin/bash
+set -euo pipefail
+root="$(cd "$(dirname "$0")/.." && pwd)"
+usage() {
+  cat <<'EOF'
+RelayDoc 1.1 | n0hup // DOCS
+Usage:
+  relay-doc render FILE.md [--profile business|technical|legal|editorial|terminal] [--output FILE.pdf] [--fallback-mono]
+  relay-doc FILE.md [options]          Legacy render syntax
+  relay-doc preview FILE.md           Glow terminal preview
+  relay-doc check FILE.pdf             Check embedded font resources
+  relay-doc open FILE.pdf              Open in default PDF viewer
+  relay-doc profiles                   List profiles
+  relay-doc fonts                      Show font catalog
+  relay-doc doctor                     Check tools and bundled resources
+  relay-doc --version | --help
+EOF
+}
+case "${1:-}" in
+  ""|--help|-h|help) usage; exit 0;;
+  --version|-V|version) echo "RelayDoc 1.1"; exit 0;;
+  profiles) printf '%s\n' business technical legal editorial terminal; exit 0;;
+  fonts) cat "$root/fonts/README.md"; exit 0;;
+  doctor)
+    bad=0
+    for utility in pandoc xelatex texlua; do
+      if command -v "$utility" >/dev/null; then echo "[OK] $utility: $(command -v "$utility")"; else echo "[ERROR] Missing $utility"; bad=1; fi
+    done
+    if command -v glow >/dev/null; then echo "[OK] glow"; else echo "[WARN] glow missing (preview only)"; fi
+    for face in Regular Bold Italic BoldItalic; do
+      [[ -f "$root/fonts/JetBrainsMono/JetBrainsMono-$face.ttf" ]] || { echo "[ERROR] Missing bundled font $face"; bad=1; }
+    done
+    [[ -f "$root/templates/layout.tex" && -f "$root/bin/check-pdf-fonts.lua" ]] || { echo "[ERROR] Missing renderer resources"; bad=1; }
+    echo "[INFO] Body font availability is verified during rendering."
+    exit "$bad";;
+  preview|check|open)
+    action="$1"; shift; [[ $# -eq 1 && -f "$1" ]] || { echo "Expected an existing file" >&2; exit 2; }
+    case "$action" in
+      preview) command -v glow >/dev/null || { echo "Install Glow: brew install glow" >&2; exit 1; }; exec glow -p -- "$1";;
+      check) exec texlua "$root/bin/check-pdf-fonts.lua" "$1";;
+      open) if [[ "$(uname -s)" == Darwin ]]; then exec open "$1"; else exec xdg-open "$1"; fi;;
+    esac;;
+  render) shift;;
+esac
+if [[ $# -lt 1 ]]; then echo "Usage: relay-doc input.md --profile business|technical|legal|editorial|terminal --output output.pdf [--fallback-mono]"; exit 2; fi
+input="$1"; shift
+profile=business
+output=""
+use_fallback=no
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --profile) profile="${2:?Missing profile}"; shift 2;;
+    --fallback-mono) use_fallback=yes; shift;;
+    --output) output="${2:?Missing output}"; shift 2;;
+    *) echo "Unknown argument: $1" >&2; exit 2;;
+  esac
+done
+case "$profile" in business|technical|legal|editorial|terminal) ;; *) echo "Invalid profile" >&2; exit 2;; esac
+[[ -f "$input" ]] || { echo "Missing input: $input" >&2; exit 2; }
+[[ -n "$output" ]] || output="${input%.*}.pdf"
+[[ "$output" == *.pdf ]] || { echo "Output must end in .pdf" >&2; exit 2; }
+[[ ! -e "$output" ]] || { echo "Output already exists: $output" >&2; exit 2; }
+for utility in pandoc xelatex texlua; do command -v "$utility" >/dev/null || { echo "Missing dependency: $utility" >&2; exit 1; }; done
+tmp="$(mktemp -d)"
+trap 'rm -rf "$tmp"' EXIT
+defaults="$root/profiles/$profile.yaml"
+if [[ "$use_fallback" == yes ]]; then
+  sed 's/"JetBrains Mono"/"Menlo"/g' "$defaults" > "$tmp/profile.yaml"
+  defaults="$tmp/profile.yaml"
+else
+  fontdir="$root/fonts/JetBrainsMono"
+  for face in Regular Bold Italic BoldItalic; do
+    [[ -f "$fontdir/JetBrainsMono-$face.ttf" ]] || { echo "Missing bundled font: $face" >&2; exit 1; }
+  done
+  # Resolve fonts by filename rather than relying on macOS family lookup.
+  awk -v dir="$fontdir" '
+    /^(  )(mainfont|monofont): "JetBrains Mono"$/ {
+      key=$1; sub(/:$/, "", key)
+      print "  " key ": JetBrainsMono-Regular.ttf"
+      print "  " key "options:"
+      print "    - \"Path=" dir "/\""
+      print "    - BoldFont=JetBrainsMono-Bold.ttf"
+      print "    - ItalicFont=JetBrainsMono-Italic.ttf"
+      print "    - BoldItalicFont=JetBrainsMono-BoldItalic.ttf"
+      next
+    }
+    {print}
+  ' "$defaults" > "$tmp/profile.yaml"
+  defaults="$tmp/profile.yaml"
+fi
+pandoc --defaults="$defaults" --include-in-header="$root/templates/layout.tex" --resource-path="$(dirname "$input"):." --from=markdown --output="$tmp/result.pdf" "$input"
+texlua "$root/bin/check-pdf-fonts.lua" "$tmp/result.pdf"
+(set -o noclobber; cat "$tmp/result.pdf" > "$output")
+echo "Published: $output"

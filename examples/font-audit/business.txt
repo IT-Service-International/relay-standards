@@ -1,0 +1,4 @@
+HGPYLN+Arial-BoldMT | embedded=YES
+BTIVIT+ArialMT | embedded=YES
+SCGWTN+JetBrainsMono-Regular | embedded=YES
+[OK] Embedded font resources verified

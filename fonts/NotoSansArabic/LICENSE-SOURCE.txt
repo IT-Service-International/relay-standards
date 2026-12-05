@@ -1,0 +1,1 @@
+Copyright from font name table, confirmed at https://raw.githubusercontent.com/google/fonts/main/ofl/notosansarabic/OFL.txt; standard OFL 1.1 text reproduced from locally installed Noto Sans license.
