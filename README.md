@@ -1,9 +1,54 @@
-# n0hup // RELAY / Standards & Conventions
-**RSC v1.1 | 2026-12-05**
+![n0hup // RELAY | Standards & Conventions](assets/repository-banner.svg)
 
-Connection lost. Mission continues.
+# n0hup // RELAY | Standards & Conventions
 
-Release candidate: 16 consolidated standards. Established identity and approved direction are consolidated here; implementation-dependent settings are target recommendations, not claims of completed deployment.
+**Version 1.1 · Release candidate · Private repository**
+
+A unified framework for brand identity, open internet conventions, technical documentation and reproducible PDF publishing. Maintained by IT Service International.
+
+## At a glance
+
+| Standards | Font library | PDF profiles | CLI |
+|---|---|---|---|
+| 16 | 12 families / 180 files | 5 | `relay-doc` |
+
+## Start here
+
+- [Brand Book (Markdown)](BRAND-BOOK.md) · [Brand Book (PDF)](docs/pdf/RELAY-Brand-Book-v1.1.pdf)
+- [Font catalog and licensing](fonts/README.md) · [Font manifest](fonts/manifest.json)
+- [CLI manual](docs/RELAYDOC.md) · [Document template](templates/document.md)
+- [Document workflow](docs/WORKFLOW.md) · [Typography guide](docs/TYPOGRAPHY-GUIDE.md) · [Font catalog PDF](docs/pdf/RELAY-Font-Catalog-v1.1.pdf) · [RFC references](REFERENCES.md)
+- [Release checklist](RELEASE-CHECKLIST.md) · [Distribution notice](REPOSITORY-NOTICE.md)
+
+## Brand palette
+
+![Brand color palette](assets/palette.svg)
+
+## Quick start
+
+Requires Pandoc, XeLaTeX and texlua. Glow is optional for Markdown preview.
+
+```bash
+./bin/relay-doc doctor
+./bin/relay-doc profiles
+./bin/relay-doc preview examples/sample.md
+./bin/relay-doc render examples/sample.md --profile technical --output sample.pdf
+./bin/relay-doc check sample.pdf
+```
+
+The renderer checks font embedding before publication and refuses to overwrite existing files.
+
+## Document profiles
+
+| Profile | PDF preview |
+|---|---|
+| Business | [business.pdf](examples/pdf-jetbrains/business.pdf) |
+| Technical | [technical.pdf](examples/pdf-jetbrains/technical.pdf) |
+| Legal | [legal.pdf](examples/pdf-jetbrains/legal.pdf) |
+| Editorial | [editorial.pdf](examples/pdf-jetbrains/editorial.pdf) |
+| Terminal | [terminal.pdf](examples/pdf-jetbrains/terminal.pdf) |
+
+## Standards registry
 
 | ID | Standard | Version |
 |---|---|---|
@@ -24,30 +69,8 @@ Release candidate: 16 consolidated standards. Established identity and approved 
 | RSC-015 | [Document Naming & Classification](standards/RSC-015-document-naming-classification.md) | 1.1 |
 | RSC-016 | [Font Library & Licensing](standards/RSC-016-font-library-licensing.md) | 1.1 |
 
-## Publication profiles
-Business, technical, legal, editorial, terminal. Markdown is the source. PDF is the publication.
+## Governance
 
-```sh
-./bin/relay-doc examples/sample.md --profile technical --output sample.pdf
-```
+This repository is a review candidate, not an approved public release. Third-party fonts retain their original licenses. Brand assets and project code/documentation require the applicable owner approval before external redistribution. Do not store confidential or customer documents here.
 
-Requires Pandoc, XeLaTeX and the profile fonts. See [SETUP](SETUP.md). Standards use BCP 14 requirement levels as defined in RSC-007. References: [RFC index](REFERENCES.md).
-
-## Fonts
-
-See [Font Library](fonts/README.md). JetBrains Mono 2.304 is bundled under SIL OFL 1.1 and loaded by file path. Updated PDF samples are in examples/pdf-jetbrains/.
-
-## Internal documents
-
-Private working files, where present, are maintained separately under internal/ and excluded from Git. They are not part of the public standards release.
-
-## Getting started
-
-- [Brand Book](BRAND-BOOK.md)
-- [RelayDoc CLI manual](docs/RELAYDOC.md)
-- [Document workflow and Vim/Glow](docs/WORKFLOW.md)
-- [Complete font catalog](fonts/README.md)
-- [Typography selection guide](docs/TYPOGRAPHY-GUIDE.md)
-- [Brand Book PDF](docs/pdf/RELAY-Brand-Book-v1.1.pdf)
-- [Font Catalog PDF](docs/pdf/RELAY-Font-Catalog-v1.1.pdf)
-- [Smoke test results](tests/SMOKE-RESULTS.txt)
+Maintained by **IT-Service-International**.
