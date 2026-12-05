@@ -29,3 +29,7 @@
 ## Dutch catalogue completed - 2026-12-05
 
 - All 27 Dutch documents and individual PDFs completed. Total: 108 editions in EN, RU, DE and NL.
+
+## Belarusian catalogue completed - 2026-12-05
+
+- All 27 Belarusian documents and individual PDFs completed; 135 editions in EN, RU, DE, NL and BE.

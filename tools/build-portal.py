@@ -67,12 +67,13 @@ with tempfile.TemporaryDirectory(dir=root) as tmp:
    if not actual.is_file():continue
    switch=' '.join(f'<a lang="{l}" href="../{article_path(rel,l)}"'+(' data-language-choice="'+l+'"' if l=='en' or translated(rel,l).exists() else '')+f'>{labels[l]}'+(' (EN)' if l!='en' and not translated(rel,l).exists() else '')+'</a>' for l in langs)
    notice='<p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p>' if lang=='ru' else ''
+   if lang=='be':notice='<p class="muted">Пераклад для азнаямлення; нарматыўнай застаецца англійская версія.</p>'
    if lang=='nl':notice='<p class="muted">Vertaling ter informatie; de Engelse versie is normatief.</p>'
    if lang=='de':notice='<p class="muted">Übersetzung zur Orientierung; maßgeblich ist die englische Fassung.</p>'
    pdf=copied.get('docs/pdf/localized/'+lang+'/'+rel.replace('/','--').removesuffix('.md')+'.pdf')
    if pdf:notice+=f'<p><a class="button" href="../{pdf}">PDF ({lang.upper()})</a></p>'
    cat='index.html?lang=en' if lang=='en' else f'index-{lang}.html'
-   body=f'<article><p class="crumb"><a href="../{cat}">{dict(ru="Каталог",de="Katalog",nl="Catalogus").get(lang,"Catalogue")}</a> / {escape(rel)}</p><p class="lang">{switch}</p>{notice}<h1>{escape(title(actual))}</h1>{convert(src,lang)}</article>'
+   body=f'<article><p class="crumb"><a href="../{cat}">{dict(ru="Каталог",de="Katalog",nl="Catalogus",be="Каталог").get(lang,"Catalogue")}</a> / {escape(rel)}</p><p class="lang">{switch}</p>{notice}<h1>{escape(title(actual))}</h1>{convert(src,lang)}</article>'
    (stage/article_path(rel,lang)).write_text(wrap(title(actual),body,lang=lang,prefix='../'))
  def tile(src,lang):
   rel=src.relative_to(root).as_posix();actual=translated(rel,lang);name=title(actual) if actual.exists() else title(src)
@@ -88,6 +89,7 @@ with tempfile.TemporaryDirectory(dir=root) as tmp:
   if l=='ru':notice=f'Переведено {count}/{len(sources)} документов. PDF доступны в каждом документе. Английский оригинал является нормативным.'
   elif l=='de':notice=f'{count}/{len(sources)} Dokumente übersetzt. PDF je Dokument; fehlende Übersetzungen: EN.'
   elif l=='nl':notice=f'{count}/{len(sources)} documenten vertaald. PDF per document; ontbrekende vertalingen: EN.'
+  elif l=='be':notice=f'Перакладзена {count}/{len(sources)} дакументаў. PDF у кожным дакуменце; адсутныя пераклады: EN.'
   elif l!='en':notice+=f' · {count}/{len(sources)} · EN'
   standards=[x for x in sources if x.parent.name=='standards'];guides=[x for x in sources if x.parent.name!='standards']
   pdfs=''.join(f'<a class="button secondary" href="{v}">{escape(Path(k).name)}</a>' for k,v in copied.items() if k.endswith('.pdf') and '/localized/' not in k)
