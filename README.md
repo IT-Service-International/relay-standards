@@ -77,6 +77,10 @@ The renderer checks font embedding before publication and refuses to overwrite e
 
 Original software: MIT · Documentation: CC BY 4.0 · Brand: reserved. See [licensing matrix](LICENSING.md) and [software license](LICENSE).
 
+## Documentation portal
+
+[Portal instructions](docs/PORTAL.md) · [Catalogue source](portal/index.html). Public website: https://n0hup.nl/docs/standards/.
+
 ## Continuous integration
 
 See [CI checks and local test instructions](docs/CI.md).

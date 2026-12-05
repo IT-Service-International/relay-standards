@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Build a static, self-contained, read-only documentation catalogue from tracked Markdown."""
+from pathlib import Path
+from html import escape
+from urllib.parse import quote, unquote
+import json, re, shutil, subprocess, tempfile
+root=Path(__file__).resolve().parents[1]
+cfg=json.loads((root/'tools/portal-config.json').read_text())
+out=root/'portal'
+sources=[root/'BRAND-BOOK.md',root/'README.md',root/'LICENSING.md',root/'RELEASE-CHECKLIST.md',root/'fonts/README.md',*sorted((root/'standards').glob('*.md')),*sorted((root/'docs').glob('*.md'))]
+sources=[p for p in sources if p.exists()]
+paths={p.relative_to(root).as_posix():f"articles/{p.relative_to(root).as_posix().replace('/', '--').removesuffix('.md')}.html" for p in sources}
+def title(p):
+ text=p.read_text()
+ m=re.search(r'^title:\s*"?([^"\n]+)"?\s*$',text,re.M) or re.search(r'^#\s+(.+)$',text,re.M)
+ return m.group(1).strip() if m else p.stem
+def wrap(name, body, lang='en', prefix='', title_suffix=True):
+ return f'''<!doctype html>
+<html lang="{lang}" dir="{'rtl' if lang=='ar' else 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(name)} | {escape(cfg['brand'])}</title><link rel="stylesheet" href="{prefix}style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="{prefix}index.html">{escape(cfg['brand'])}</a><span class="version">{escape(cfg['version'])}</span><nav><a href="{prefix}index.html">Catalogue</a><a href="{escape(cfg['repo'])}">Repository</a><a href="{escape(cfg['release'])}">Release</a></nav></div></header><main id="content">{body}</main><footer>{escape(cfg['footer'])} · <a href="{prefix}articles/LICENSING.html">Licensing</a></footer><script src="{prefix}search.js" defer></script></body></html>'''
+def content_link(src,val):
+ if val.startswith(('#','https:','http:','mailto:','data:')): return val
+ if re.match(r'^[a-zA-Z][a-zA-Z0-9+.-]*:',val): return '#'
+ name,sep,anchor=val.partition('#')
+ try: rel=(src.parent/unquote(name)).resolve().relative_to(root).as_posix()
+ except ValueError: return '#'
+ suffix=('#'+anchor) if sep else ''
+ if rel in paths: return '../'+paths[rel]+suffix
+ if rel in copied: return '../'+copied[rel]+suffix
+ return cfg['repo']+'/blob/main/'+quote(rel,safe='/')+suffix
+def convert(src):
+ raw=subprocess.check_output(['pandoc','--from=markdown-raw_html-raw_tex','--to=html5',str(src)],text=True)
+ raw = re.sub(r'(?m)^-- $', '--&#32;', raw)
+ return re.sub(r'(href|src)="([^"]+)"',lambda m: m[1]+'="'+escape(content_link(src,m[2]),quote=True)+'"',raw)
+locales={
+'en':('Documentation catalogue','Standards, guides, fonts and publishing tools.','Search documents','Standards','Guides and references','English source documents.'),
+'ru':('Каталог документации','Стандарты, руководства, шрифты и инструменты публикации.','Поиск документов','Стандарты','Руководства и справочные материалы','Исходные документы на английском языке.'),
+'de':('Dokumentationskatalog','Standards, Leitfäden, Schriften und Publikationswerkzeuge.','Dokumente suchen','Standards','Leitfäden und Referenzen','Quelldokumente auf Englisch.'),
+'nl':('Documentatiecatalogus','Normen, handleidingen, lettertypen en publicatietools.','Documenten zoeken','Normen','Handleidingen en referenties','Brondocumenten in het Engels.'),
+'be':('Каталог дакументацыі','Стандарты, кіраўніцтвы, шрыфты і інструменты публікацыі.','Пошук дакументаў','Стандарты','Кіраўніцтвы і даведкі','Зыходныя дакументы па-англійску.'),
+'az':('Sənədləşmə kataloqu','Standartlar, təlimatlar, şriftlər və nəşr alətləri.','Sənədləri axtar','Standartlar','Təlimatlar və istinadlar','Mənbə sənədləri ingilis dilindədir.'),
+'ar':('دليل الوثائق','المعايير والأدلة والخطوط وأدوات النشر.','البحث في الوثائق','المعايير','الأدلة والمراجع','الوثائق الأصلية باللغة الإنجليزية.')}
+labels={'en':'English','ru':'Русский','de':'Deutsch','nl':'Nederlands','be':'Беларуская','az':'Azərbaycan dili','ar':'العربية'}
+with tempfile.TemporaryDirectory(dir=root) as tmp:
+ stage=Path(tmp)/'portal';stage.mkdir();(stage/'articles').mkdir();(stage/'files').mkdir()
+ copied={}
+ for source in [*sorted((root/'docs').rglob('*.pdf')),*sorted((root/'assets').glob('*.png')),*sorted((root/'assets').glob('*.svg'))]:
+  rel=source.relative_to(root).as_posix();dest='files/'+rel.replace('/','--');shutil.copy2(source,stage/dest);copied[rel]=dest
+ for src in sources:
+  rel=src.relative_to(root).as_posix(); body=f'<article><p class="crumb"><a href="../index.html">Catalogue</a> / {escape(rel)}</p><h1>{escape(title(src))}</h1>{convert(src)}</article>'
+  (stage/paths[rel]).write_text(wrap(title(src),body,prefix='../'))
+ def tile(src):
+  rel=src.relative_to(root).as_posix();name=title(src)
+  return f'<a class="tile" data-card href="{paths[rel]}"><span class="code">{escape(src.stem.split("-")[0] if src.parent.name!="standards" else "-".join(src.stem.split("-")[:cfg["id_parts"]]))}</span><strong>{escape(name)}</strong><span class="path">{escape(rel)}</span></a>'
+ langs=cfg['languages']
+ language_nav=' '.join(f'<a lang="{l}" href="{"index.html" if l=="en" else "index-"+l+".html"}">{labels[l]}</a>' for l in langs)
+ for l in langs:
+  heading,desc,search,std,guide,notice=locales[l]
+  standards=[x for x in sources if x.parent.name=='standards'];guides=[x for x in sources if x.parent.name!='standards']
+  pdfs=''.join(f'<a class="button secondary" href="{v}">{escape(Path(k).name)}</a>' for k,v in copied.items() if k.endswith('.pdf'))
+  body=f'<section class="hero"><span class="eyebrow">{escape(cfg["eyebrow"])}</span><h1>{escape(heading)}</h1><p>{escape(desc)}</p><p class="lang">{language_nav}</p><p class="muted">{escape(notice)}</p><div class="buttons"><a class="button" href="{escape(cfg["release"])}">Release / Download</a>{pdfs}</div></section><div class="stats"><div><b>16</b><span> Standards</span></div><div><b>180</b><span> Font files</span></div><div><b>5</b><span> PDF profiles</span></div></div><label for="search">{escape(search)}</label><input id="search" type="search" placeholder="{escape(search)}" autocomplete="off"><p id="count" role="status"></p><section><h2>{escape(std)}</h2><div class="grid">{"".join(tile(x) for x in standards)}</div></section><section><h2>{escape(guide)}</h2><div class="grid">{"".join(tile(x) for x in guides)}</div></section>'
+  (stage/('index.html' if l=='en' else f'index-{l}.html')).write_text(wrap(heading,body,lang=l))
+ css='''*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.skip{position:absolute;left:-100vw}.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--bg);padding:1rem}header{border-bottom:1px solid var(--line);background:var(--panel)}.header-inner{max-width:1120px;margin:auto;padding:1rem 24px;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.brand{font-weight:800;font-size:1.12rem}.version{font-family:monospace;color:var(--muted);font-size:.85rem}nav{margin-inline-start:auto;display:flex;gap:1rem}main{max-width:1120px;margin:auto;padding:36px 24px 70px}.hero{border:1px solid var(--line);background:var(--panel);padding:32px;border-radius:12px}.eyebrow,.code{font:700 .8rem monospace;color:var(--muted);letter-spacing:.05em}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:.4rem 0 1rem}h2{margin:2rem 0 1rem}.hero p{max-width:70ch}.muted,.path,.crumb{color:var(--muted);font-size:.85rem}.lang{display:flex;flex-wrap:wrap;gap:12px}.buttons{display:flex;gap:10px;flex-wrap:wrap}.button{border:1px solid var(--accent);padding:8px 15px;border-radius:6px;font-weight:600}.stats{display:flex;gap:1rem;margin:24px 0;flex-wrap:wrap}.stats div{background:var(--panel);border:1px solid var(--line);padding:13px 20px;flex:1;min-width:130px;border-radius:6px}.stats b{font-size:1.5rem;color:var(--accent)}label{display:block;font-weight:600}input{width:100%;padding:12px;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:6px;font:inherit}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}.tile{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:16px;min-height:120px;color:var(--fg)}.tile:hover{border-color:var(--accent);text-decoration:none}.tile strong{font-size:1.05rem}.path{overflow-wrap:anywhere}.tile[hidden]{display:none}article{max-width:900px;margin:auto;overflow-wrap:anywhere}article h1{font-size:2.2rem}pre,code{font-family:ui-monospace,monospace}pre{overflow:auto;padding:16px;background:var(--panel);border:1px solid var(--line)}table{border-collapse:collapse;width:100%;display:block;overflow:auto}td,th{border:1px solid var(--line);padding:.55rem;text-align:start}img{max-width:100%;height:auto}footer{padding:24px;border-top:1px solid var(--line);text-align:center;color:var(--muted)}@media(max-width:600px){nav{margin-inline-start:0}.hero{padding:20px}main{padding:22px 16px}}'''
+ (stage/'style.css').write_text(':root{'+''.join(f'--{k}:{v};' for k,v in cfg['colors'].items())+'}'+css)
+ (stage/'search.js').write_text('''const input=document.querySelector('#search');if(input){const cards=[...document.querySelectorAll('[data-card]')];const count=document.querySelector('#count');function filter(){const q=input.value.toLocaleLowerCase().trim();let n=0;for(const c of cards){c.hidden=!c.textContent.toLocaleLowerCase().includes(q);if(!c.hidden)n++;}count.textContent=n+' / '+cards.length;}input.addEventListener('input',filter);filter();}''')
+ if out.exists(): shutil.rmtree(out)
+ shutil.copytree(stage,out)
+print(f"Built {len(sources)} articles, {len(langs)} localized catalogue pages in {out}")

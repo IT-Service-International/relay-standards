@@ -1,0 +1,26 @@
+{
+  "brand": "n0hup // RELAY",
+  "version": "RSC 1.1 RC",
+  "eyebrow": "RELAY / DOCUMENTATION",
+  "footer": "Connection lost. Mission continues.",
+  "repo": "https://github.com/IT-Service-International/relay-standards",
+  "release": "https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1",
+  "languages": [
+    "en",
+    "ru",
+    "de",
+    "nl",
+    "be",
+    "az",
+    "ar"
+  ],
+  "id_parts": 2,
+  "colors": {
+    "bg": "#0a110c",
+    "panel": "#111d14",
+    "fg": "#a4c9a9",
+    "accent": "#8cf5a4",
+    "muted": "#9fbdac",
+    "line": "#274831"
+  }
+}

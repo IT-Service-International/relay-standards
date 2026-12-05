@@ -4,7 +4,7 @@ Approved licensing model | 2026-12-05
 
 | Component | Scope | License |
 |---|---|---|
-| RelayDoc software | Original code in bin/, install.py, install.sh, tests/, software configurations in profiles/, and original LaTeX publishing code in templates/layout.tex | [MIT](LICENSE) |
+| RelayDoc software | Original code in bin/, install.py, install.sh, tools/, tests/, software configurations in profiles/, and original LaTeX publishing code in templates/layout.tex | [MIT](LICENSE) |
 | Documentation | Original prose in Markdown guides, standards/, docs/, fonts/README.md, manifest metadata, generic Markdown template and corresponding documentation PDFs; subject to exclusions below | [CC BY 4.0](LICENSE-DOCUMENTATION.md) |
 | Fonts | Individual third-party font files and notices in fonts/ | Original per-family licenses |
 | Brand | RELAY name, logos, marks, banner and palette artwork in assets/, and corresponding brand elements wherever reproduced | All rights reserved, except uses permitted by law |
