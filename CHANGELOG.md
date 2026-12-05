@@ -39,3 +39,9 @@
 - Translated all 16 Arabic standards; 151 total PDF editions.
 - Added LuaLaTeX Arabic RTL template and LTR code blocks with verified embedded fonts.
 - Remaining Arabic guides and Azerbaijani edition pending.
+
+## Complete multilingual catalogue - 2026-12-05
+
+- Completed Arabic and Azerbaijani editions; 189 PDF editions across seven languages.
+- Added Arabic checklist symbols and localized RTL code handling.
+- Verified PDF font embedding and local portal links. Editorial and full visual review remain pending.
