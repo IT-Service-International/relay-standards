@@ -73,6 +73,10 @@ The renderer checks font embedding before publication and refuses to overwrite e
 
 Original software: MIT · Documentation: CC BY 4.0 · Brand: reserved. See [licensing matrix](LICENSING.md) and [software license](LICENSE).
 
+## Continuous integration
+
+See [CI checks and local test instructions](docs/CI.md).
+
 ## Governance
 
 This repository is a public release candidate, not a final production release. Software and original documentation use their respective open licenses; brand assets remain reserved. See [LICENSING.md](LICENSING.md). Third-party fonts retain their original licenses. macOS smoke tests passed; Linux and Windows compatibility and full PDF visual review have not yet been verified. Do not store confidential or customer documents here.

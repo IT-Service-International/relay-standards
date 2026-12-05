@@ -1,0 +1,31 @@
+name: Standards CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-liberation fonts-texgyre fontconfig
+      - name: Verify structure, fonts and Markdown
+        run: python3 tests/check_repository.py
+      - name: Check Bash syntax
+        run: for script in bin/relay-doc tests/smoke.sh tests/ci-linux.sh; do bash -n "$script"; done
+      - name: Render five profiles and verify font embedding
+        run: bash tests/ci-linux.sh
