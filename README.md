@@ -69,8 +69,12 @@ The renderer checks font embedding before publication and refuses to overwrite e
 | RSC-015 | [Document Naming & Classification](standards/RSC-015-document-naming-classification.md) | 1.1 |
 | RSC-016 | [Font Library & Licensing](standards/RSC-016-font-library-licensing.md) | 1.1 |
 
+## Licensing
+
+Original software: MIT · Documentation: CC BY 4.0 · Brand: reserved. See [licensing matrix](LICENSING.md) and [license notice](LICENSE).
+
 ## Governance
 
-This repository is a review candidate, not an approved public release. Third-party fonts retain their original licenses. Brand assets and project code/documentation require the applicable owner approval before external redistribution. Do not store confidential or customer documents here.
+This repository is a review candidate, not an approved public release. Third-party fonts retain their original licenses. The licensed software and documentation may be used under their stated terms; brand assets remain reserved. Making this private repository public requires release approval. Do not store confidential or customer documents here.
 
 Maintained by **IT-Service-International**.
