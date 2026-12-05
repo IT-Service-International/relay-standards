@@ -4,7 +4,7 @@ author: "n0hup // RELAY"
 date: "2026-12-05"
 version: "1.1"
 document-id: "RSC-007"
-status: "Releasekandidaat v1.1"
+status: "Stabiele release v1.1.0"
 ---
 
 # Vereisten

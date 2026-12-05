@@ -2,7 +2,7 @@
 
 # n0hup // RELAY | Standards & Conventions
 
-**Version 1.1 · Public release candidate**
+**RSC v1.1.0 · Stable release**
 
 A unified framework for brand identity, open internet conventions, technical documentation and reproducible PDF publishing. Maintained by IT Service International.
 
@@ -87,6 +87,6 @@ See [CI checks and local test instructions](docs/CI.md).
 
 ## Governance
 
-This repository is a public release candidate, not a final production release. Software and original documentation use their respective open licenses; brand assets remain reserved. See [LICENSING.md](LICENSING.md). Third-party fonts retain their original licenses. macOS smoke tests passed; Linux and Windows compatibility and full PDF visual review have not yet been verified. Do not store confidential or customer documents here.
+This repository contains the stable public release. Software and original documentation use their respective open licenses; brand assets remain reserved. See [LICENSING.md](LICENSING.md). Third-party fonts retain their original licenses. macOS smoke tests passed; Linux and Windows compatibility has not been independently verified. Do not store confidential or customer documents here.
 
 Maintained by **IT-Service-International**.

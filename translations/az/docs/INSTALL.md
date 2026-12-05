@@ -63,4 +63,4 @@ Yeniləmə seçilmiş şrift rejimini saxlayır; dəyişmək üçün --portable-
 
 Standart olaraq ~/.local/share/relay-doc və ~/.local/bin/relay-doc. Əlaqəsiz quraşdırma və launcher əvəz olunmur. Silinmə yalnız idarə olunan quraşdırma və launcher-i silir, sənədləri və sistem şriftlərini yox. Şəxsi faylları idarə olunan qovluqdan kənar saxlayın. Repo klonu ayrıdır.
 
-Quraşdırıcını yoxlamaq üçün tag lazım deyil; main cari namizədi quraşdırır. Gələcək imzalanmış/təsdiqlənmiş buraxılışlar müvafiq tag-dan quraşdırıla bilər.
+Təsdiqlənmiş buraxılışı quraşdırmaq üçün əvvəlcə v1.1.0 tag-na keçin. Main sonrakı dəyişiklikləri ehtiva edə bilər.

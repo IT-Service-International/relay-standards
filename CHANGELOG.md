@@ -45,3 +45,11 @@
 - Completed Arabic and Azerbaijani editions; 189 PDF editions across seven languages.
 - Added Arabic checklist symbols and localized RTL code handling.
 - Verified PDF font embedding and local portal links. Editorial and full visual review remain pending.
+
+## v1.1.0 - 2026-12-06
+
+- First stable public release, approved by the owner on 2026-12-06.
+- Complete documentation catalogue: 27 documents in seven languages, 189 PDF editions.
+- RTL Arabic layout, embedded font verification, five RelayDoc profiles, and licensed font library.
+- GitHub primary repository and Codeberg source mirror.
+- macOS smoke tests passed. Linux and Windows compatibility is not independently certified.

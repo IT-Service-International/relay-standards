@@ -4,7 +4,7 @@ author: "n0hup // RELAY"
 date: "2026-12-05"
 version: "1.1"
 document-id: "RLY-BB-001"
-status: "Releasekandidaat"
+status: "Stabiele release v1.1.0"
 ---
 
 # Identiteit
@@ -65,4 +65,4 @@ A4, marges 25 mm, regelafstand 1,15; titel 22 pt; H1 16 pt; H2 13 pt; H3 11 pt v
 
 # Governance
 
-RSC-001 tot en met RSC-016 zijn normatieve referenties. Versie 1.1 is een beoordelingskandidaat, geen definitieve release. Controleer visuele weergave, links, toegankelijkheid, feitelijke claims en licenties. Exacte logo's, vrije ruimte, CMYK voor druk en vertaalde vormgeving blijven toekomstig werk.
+RSC-001 tot en met RSC-016 zijn normatieve referenties. Versie 1.1.0 is op 2026-12-06 door de eigenaar goedgekeurd. Controleer visuele weergave, links, toegankelijkheid, feitelijke claims en licenties. Exacte logo's, vrije ruimte, CMYK voor druk en vertaalde vormgeving blijven toekomstig werk.

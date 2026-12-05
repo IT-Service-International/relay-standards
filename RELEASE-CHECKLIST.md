@@ -1,4 +1,4 @@
-# RSC v1.1 | Release candidate
+# RSC v1.1.0 | Stable release
 
 - [x] 16 standards and consolidated Brand Book
 - [x] Five PDF profiles and embedded font smoke tests
@@ -15,10 +15,13 @@
 - [x] Verify all 180 bundled font files against SHA256SUMS
 - [ ] Complete cross-platform validation and visual review of final publication
 - [x] Owner explicitly authorized public access to the v1.1 release candidate (2026-12-05)
-- [ ] Approve final version tag
+- [x] Approve final version tag
 
-Repository is publicly accessible on GitHub as a release candidate; no final production release has been made. Local full archive includes private files; do not upload it. The public candidate remains a review artifact.
+The owner approved v1.1.0 on 2026-12-06. The local full archive contains private files; do not upload it.
 
 ## Audit evidence (2026-12-05)
 
 All macOS smoke tests passed, including five profiles, legacy CLI, overwrite protection and invalid-profile handling. Noto Sans Arabic OFL matches the upstream Google Fonts copy. No common credential-pattern matches or obvious private-file names were found in the reviewed Git history; this is not a guarantee of absence. PDFs contain sample text and brand guidance, including public RELAY contact addresses and references to Eurodesign. Linux/Windows execution and full visual review remain unverified.
+
+Version 1.1.0 was approved for public release by the owner on 2026-12-06.
+macOS smoke tests passed; Linux and Windows compatibility has not been independently verified.

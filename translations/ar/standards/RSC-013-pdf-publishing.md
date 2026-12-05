@@ -4,7 +4,7 @@ author: "n0hup // RELAY"
 date: "2026-12-05"
 version: "1.1"
 document-id: "RSC-013"
-status: "مرشح الإصدار v1.1"
+status: "إصدار مستقر v1.1.0"
 ---
 
 # مسار العمل

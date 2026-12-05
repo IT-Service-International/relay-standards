@@ -2,7 +2,7 @@
 
 # n0hup // RELAY | Standards & Conventions
 
-**Version 1.1 · Öffentlicher Freigabekandidat**
+**RSC v1.1.0 · Stabile Version**
 
 Ein einheitlicher Rahmen für Markenidentität, offene Internetkonventionen, technische Dokumentation und reproduzierbare PDF-Veröffentlichung. Betreut von IT Service International.
 
@@ -87,6 +87,6 @@ Siehe [CI-Prüfungen und lokale Testanleitung](docs/CI.md).
 
 ## Governance
 
-Dieses Repository ist ein öffentlicher Freigabekandidat, keine endgültige Produktionsfreigabe. Software und Originaldokumentation nutzen ihre jeweiligen freien Lizenzen; Markenrechte bleiben vorbehalten. Siehe [LICENSING.md](LICENSING.md). Drittanbieter-Schriften behalten ihre Originallizenzen. macOS-Smoke-Tests bestanden; Linux- und Windows-Kompatibilität sowie vollständige visuelle PDF-Prüfung sind noch nicht bestätigt. Keine vertraulichen oder Kundendokumente hier speichern.
+Dieses Repository enthält die stabile öffentliche Version. Software und Originaldokumentation nutzen ihre jeweiligen freien Lizenzen; Markenrechte bleiben vorbehalten. Siehe [LICENSING.md](LICENSING.md). Drittanbieter-Schriften behalten ihre Originallizenzen. macOS-Smoke-Tests bestanden; Linux- und Windows-Kompatibilität nicht unabhängig geprüft. Keine vertraulichen oder Kundendokumente hier speichern.
 
 Betreut von **IT-Service-International**.

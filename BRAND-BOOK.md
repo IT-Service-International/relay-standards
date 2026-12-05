@@ -4,7 +4,7 @@ author: "n0hup // RELAY"
 date: "2026-12-05"
 version: "1.1"
 document-id: "RLY-BB-001"
-status: "Release candidate"
+status: "Stable release v1.1.0"
 ---
 
 # Identity
@@ -65,4 +65,4 @@ A4, 25 mm margins, 1.15 line spacing; title 22 pt; H1 16 pt; H2 13 pt; H3 11 pt 
 
 # Governance
 
-RSC-001 through RSC-016 are the normative reference. Version 1.1 is a review candidate, not a public release. Verify visual rendering, links, accessibility, factual claims and licenses. Exact logo artwork, clear space, print CMYK and translated assets remain future work.
+RSC-001 through RSC-016 are the normative reference. Version 1.1.0 was approved for public release by the owner on 2026-12-06. Verify visual rendering, links, accessibility, factual claims and licenses. Exact logo artwork, clear space, print CMYK and translated assets remain future work.

@@ -1,4 +1,4 @@
-# RSC v1.1 | Buraxılış namizədi
+# RSC v1.1.0 | Sabit buraxılış
 
 - [x] 16 standart və birləşdirilmiş brend kitabı
 - [x] Beş PDF profili və şrift yerləşdirmə smoke testləri
@@ -15,10 +15,13 @@
 - [x] 180 şrift faylı SHA256SUMS ilə yoxlanılıb
 - [ ] Platformalararası və yekun vizual yoxlamanı tamamla
 - [x] Sahib v1.1 namizədinə açıq girişi təsdiqləyib (2026-12-05)
-- [ ] Yekun versiya tag-ını təsdiqlə
+- [x] Yekun versiya tag-ını təsdiqlə
 
-Repo GitHub-da açıq buraxılış namizədidir; yekun buraxılış hələ edilməyib. Tam lokal arxiv şəxsi faylları ehtiva edir; yükləməyin. Açıq namizəd yoxlama artefaktıdır.
+Sahib v1.1.0 versiyasını 2026-12-06 tarixində təsdiqləyib. Tam lokal arxiv şəxsi faylları ehtiva edir; yükləməyin.
 
 ## Audit sübutları (2026-12-05)
 
 macOS smoke testləri keçib: beş profil, köhnə CLI, əvəzləmə qorunması və yanlış profil. Noto Sans Arabic OFL Google Fonts mənbə nüsxəsinə uyğundur. Yoxlanan Git tarixində tipik giriş məlumatı nümunələri və aşkar şəxsi fayl adları tapılmayıb; bu, onların olmamasına zəmanət deyil. PDF nümunə mətni, brend təlimatı, açıq RELAY əlaqələri və Eurodesign istinadları ehtiva edir. Linux/Windows icrası və tam vizual yoxlama təsdiqlənməyib.
+
+1.1.0 versiyası sahib tərəfindən 2026-12-06 tarixində təsdiqlənib.
+macOS smoke testləri keçib; Linux və Windows uyğunluğu müstəqil təsdiqlənməyib.

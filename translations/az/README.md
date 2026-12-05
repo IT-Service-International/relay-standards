@@ -2,7 +2,7 @@
 
 # n0hup // RELAY | Standards & Conventions
 
-**Version 1.1 · Açıq buraxılış namizədi**
+**RSC v1.1.0 · Sabit buraxılış**
 
 Brend kimliyi, açıq internet konvensiyaları, texniki sənədləşmə və təkrarlana bilən PDF nəşri üçün vahid sistem. IT Service International tərəfindən müşayiət edilir.
 
@@ -87,6 +87,6 @@ Bax [CI yoxlamaları və lokal test təlimatı](docs/CI.md).
 
 ## Governance
 
-Bu repo açıq buraxılış namizədidir, yekun istehsal buraxılışı deyil. Proqram və orijinal sənədlər müvafiq açıq lisenziyalardan istifadə edir; brend hüquqları qorunur. Bax [LICENSING.md](LICENSING.md). Üçüncü tərəf şriftləri orijinal lisenziyalarını saxlayır. macOS smoke testləri keçib; Linux/Windows uyğunluğu və tam vizual PDF yoxlaması təsdiqlənməyib. Burada məxfi və müştəri sənədlərini saxlamayın.
+Repo sabit açıq buraxılışı ehtiva edir. Proqram və orijinal sənədlər müvafiq açıq lisenziyalardan istifadə edir; brend hüquqları qorunur. Bax [LICENSING.md](LICENSING.md). Üçüncü tərəf şriftləri orijinal lisenziyalarını saxlayır. macOS smoke testləri keçib; Linux və Windows uyğunluğu müstəqil təsdiqlənməyib. Burada məxfi və müştəri sənədlərini saxlamayın.
 
 Müşayiət edir **IT-Service-International**.

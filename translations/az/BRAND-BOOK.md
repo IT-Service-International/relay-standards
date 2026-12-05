@@ -4,7 +4,7 @@ author: "n0hup // RELAY"
 date: "2026-12-05"
 version: "1.1"
 document-id: "RLY-BB-001"
-status: "Buraxılış namizədi"
+status: "Sabit buraxılış v1.1.0"
 ---
 
 # Kimlik
@@ -65,4 +65,4 @@ A4, 25 mm kənar, 1.15 interval; başlıq 22 pt; H1 16 pt; H2 13 pt; H3 11 pt qa
 
 # İdarəetmə
 
-RSC-001-dən RSC-016-dək normativ istinadlardır. Versiya 1.1 yekun deyil, yoxlama namizədidir. Vizual görünüş, keçidlər, əlçatanlıq, fakt iddiaları və lisenziyalar yoxlanmalıdır. Dəqiq loqo, qoruyucu sahə, çap CMYK və tərcümə edilmiş vizual resurslar gələcək işlərdir.
+RSC-001-dən RSC-016-dək normativ istinadlardır. 1.1.0 versiyası sahib tərəfindən 2026-12-06 tarixində təsdiqlənib. Vizual görünüş, keçidlər, əlçatanlıq, fakt iddiaları və lisenziyalar yoxlanmalıdır. Dəqiq loqo, qoruyucu sahə, çap CMYK və tərcümə edilmiş vizual resurslar gələcək işlərdir.

@@ -63,4 +63,4 @@ Bijwerken behoudt de lettertypemodus; gebruik --portable-fonts of --original-fon
 
 Standaard gebruikt installatie ~/.local/share/relay-doc en ~/.local/bin/relay-doc. Bestaande niet-gerelateerde installaties of launchers worden niet overschreven. Verwijderen wist alleen de beheerde installatie en launcher, niet documenten of systeemlettertypen. Bewaar persoonlijke bestanden buiten de beheerde map. Het gekloonde repository blijft afzonderlijk.
 
-Geen releasetag nodig om dit installatieprogramma te testen; installatie vanaf main gebruikt de huidige beoordelingskandidaat. Toekomstige ondertekende/goedgekeurde releases kunnen vanaf een uitgecheckte releasetag worden geïnstalleerd.
+Checkout tag v1.1.0 voor installatie van de goedgekeurde release. Main kan latere wijzigingen bevatten.

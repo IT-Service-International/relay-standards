@@ -12,6 +12,6 @@ Təsdiqlənmiş model | 2026-12-05
 
 MIT yalnız yuxarıdakı proqram əhatəsinə aiddir; sənədləşmə, şriftlər, üçüncü tərəf və brend materiallarını yenidən lisenziyalaşdırmır. CC BY 4.0 orijinal mətnə aiddir, daxil edilmiş loqo, nişan və üçüncü tərəf materialına deyil. Şrift lisenziyaları dəyişmir; fərdi bildiriş və paylama şərtlərini yoxlayın.
 
-Repo təsdiqlənmiş buraxılış namizədi kimi açıqdır; son istehsal buraxılışı gözlənilir. Model məxfi faylların açıqlanmasına icazə vermir. Orijinal mənbələrin hüquq və bildirişləri qüvvədə qalır.
+Repo təsdiqlənmiş sabit buraxılış kimi açıqdır. Model məxfi faylların açıqlanmasına icazə vermir. Orijinal mənbələrin hüquq və bildirişləri qüvvədə qalır.
 
 Mənbələr: [MIT](https://opensource.org/license/mit), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode), [OFL](https://openfontlicense.org/).

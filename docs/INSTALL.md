@@ -63,4 +63,4 @@ Update retains the selected font mode; use --portable-fonts or --original-fonts 
 
 By default, installation uses ~/.local/share/relay-doc and ~/.local/bin/relay-doc. An existing unrelated installation or launcher is not overwritten. Uninstall removes only the managed installation and launcher, not your documents or system fonts. Keep personal files outside the managed directory. The repository clone remains separate.
 
-No release tag is required to test this installer; installing main uses the current review candidate. Future signed/approved releases can be installed from a checked-out release tag.
+To install the approved release, check out tag v1.1.0 before running the installer. Main may include subsequent changes.

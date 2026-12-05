@@ -1,4 +1,4 @@
-# RSC v1.1 | Releasekandidaat
+# RSC v1.1.0 | Stabiele release
 
 - [x] 16 standaarden en geconsolideerd merkhandboek
 - [x] Vijf PDF-profielen en smoketests voor lettertype-insluiting
@@ -15,10 +15,13 @@
 - [x] Alle 180 gebundelde lettertypebestanden vergeleken met SHA256SUMS
 - [ ] Platformoverschrijdende validatie en visuele eindcontrole voltooien
 - [x] Eigenaar heeft openbare toegang tot v1.1-releasekandidaat expliciet geautoriseerd (2026-12-05)
-- [ ] Definitieve releasetag goedkeuren
+- [x] Definitieve releasetag goedkeuren
 
-Het repository is openbaar op GitHub als releasekandidaat; geen definitieve productierelease. Het volledige lokale archief bevat privébestanden; upload dit niet. De openbare kandidaat blijft een beoordelingsartefact.
+De eigenaar keurde v1.1.0 op 2026-12-06 goed. Upload het volledige lokale archief met privébestanden niet.
 
 ## Auditbewijs (2026-12-05)
 
 Alle macOS-smoketests geslaagd, inclusief vijf profielen, oude CLI, overschrijfbescherming en ongeldige profielen. Noto Sans Arabic OFL komt overeen met Google Fonts-bron. Geen gebruikelijke credentialpatronen of duidelijk particuliere bestandsnamen gevonden in de beoordeelde Git-geschiedenis; dit garandeert hun afwezigheid niet. PDF's bevatten voorbeeldtekst en merkrichtlijnen, inclusief openbare RELAY-contacten en Eurodesign-verwijzingen. Linux/Windows-uitvoering en volledige visuele controle blijven onbevestigd.
+
+Versie 1.1.0 is op 2026-12-06 door de eigenaar goedgekeurd.
+macOS-smoketests geslaagd; Linux- en Windows-compatibiliteit niet onafhankelijk geverifieerd.

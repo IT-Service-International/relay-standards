@@ -63,4 +63,4 @@ Updates behalten den Schriftmodus; zum Wechsel ausdrücklich --portable-fonts od
 
 Standardmäßig werden ~/.local/share/relay-doc und ~/.local/bin/relay-doc verwendet. Fremde Installationen oder Startprogramme werden nicht überschrieben. Die Deinstallation entfernt nur die verwaltete Installation und das Startprogramm, nicht Dokumente oder Systemschriften. Persönliche Dateien außerhalb des verwalteten Verzeichnisses aufbewahren. Der Repository-Klon bleibt getrennt.
 
-Zum Testen ist kein Release-Tag erforderlich; main installiert den aktuellen Prüfungskandidaten. Zukünftige signierte/genehmigte Releases können aus dem ausgecheckten Release-Tag installiert werden.
+Für die genehmigte Version vor der Installation den Tag v1.1.0 auschecken. Main kann spätere Änderungen enthalten.

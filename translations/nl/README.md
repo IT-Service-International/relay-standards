@@ -2,7 +2,7 @@
 
 # n0hup // RELAY | Standards & Conventions
 
-**Version 1.1 · Openbare releasekandidaat**
+**RSC v1.1.0 · Stabiele release**
 
 Een uniform raamwerk voor merkidentiteit, open internetconventies, technische documentatie en reproduceerbare PDF-publicatie. Beheerd door IT Service International.
 
@@ -87,6 +87,6 @@ Zie [CI-controles en lokale testinstructies](docs/CI.md).
 
 ## Governance
 
-Dit repository is een openbare releasekandidaat, geen definitieve productierelease. Software en originele documentatie gebruiken respectieve open licenties; merkrechten blijven voorbehouden. Zie [LICENSING.md](LICENSING.md). Lettertypen van derden behouden hun originele licenties. macOS-smoketests geslaagd; Linux- en Windows-compatibiliteit en volledige visuele PDF-controle nog onbevestigd. Bewaar hier geen vertrouwelijke of klantdocumenten.
+Dit repository bevat de stabiele openbare release. Software en originele documentatie gebruiken respectieve open licenties; merkrechten blijven voorbehouden. Zie [LICENSING.md](LICENSING.md). Lettertypen van derden behouden hun originele licenties. macOS-smoketests geslaagd; Linux- en Windows-compatibiliteit niet onafhankelijk geverifieerd. Bewaar hier geen vertrouwelijke of klantdocumenten.
 
 Beheerd door **IT-Service-International**.

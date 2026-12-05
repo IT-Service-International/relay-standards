@@ -4,7 +4,7 @@ author: "n0hup // RELAY"
 date: "2026-12-05"
 version: "1.1"
 document-id: "RSC-009"
-status: "Кандидат релиза v1.1"
+status: "Стабильный релиз v1.1.0"
 lang: ru
 ---
 

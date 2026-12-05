@@ -4,7 +4,7 @@ author: "n0hup // RELAY"
 date: "2026-12-05"
 version: "1.1"
 document-id: "RLY-BB-001"
-status: "Freigabekandidat"
+status: "Stabile Version v1.1.0"
 ---
 
 # Identität
@@ -65,4 +65,4 @@ A4, 25 mm Rand, Zeilenabstand 1,15; Titel 22 pt; H1 16 pt; H2 13 pt; H3 11 pt fe
 
 # Governance
 
-RSC-001 bis RSC-016 sind die normative Referenz. Version 1.1 ist ein Prüfungskandidat, keine endgültige Veröffentlichung. Darstellung, Links, Barrierefreiheit, Tatsachenbehauptungen und Lizenzen prüfen. Exakte Logovorlagen, Schutzraum, Druck-CMYK und übersetzte Gestaltungselemente bleiben zukünftige Aufgaben.
+RSC-001 bis RSC-016 sind die normative Referenz. Version 1.1.0 wurde am 2026-12-06 vom Eigentümer zur Veröffentlichung freigegeben. Darstellung, Links, Barrierefreiheit, Tatsachenbehauptungen und Lizenzen prüfen. Exakte Logovorlagen, Schutzraum, Druck-CMYK und übersetzte Gestaltungselemente bleiben zukünftige Aufgaben.

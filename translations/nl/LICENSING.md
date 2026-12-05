@@ -12,6 +12,6 @@ Goedgekeurd licentiemodel | 2026-12-05
 
 MIT is beperkt tot de hierboven omschreven software. Het verleent geen nieuwe licentie voor documentatie, lettertypen, materiaal van derden of merkelementen. CC BY 4.0 geldt voor originele documentatie, niet voor ingesloten logo's, merken of materiaal van derden. Lettertypelicenties blijven ongewijzigd; controleer individuele vermeldingen en distributievoorwaarden.
 
-Dit repository is openbaar toegankelijk als goedgekeurde releasekandidaat; definitieve productierelease is nog niet gemaakt. Het model machtigt geen openbaarmaking van vertrouwelijke bestanden. Relevante rechten en vermeldingen van oorspronkelijke aanbieders blijven bepalend.
+Dit repository is openbaar toegankelijk als goedgekeurde stabiele release. Het model machtigt geen openbaarmaking van vertrouwelijke bestanden. Relevante rechten en vermeldingen van oorspronkelijke aanbieders blijven bepalend.
 
 Bronnen: [MIT](https://opensource.org/license/mit), [CC BY 4.0 juridische tekst](https://creativecommons.org/licenses/by/4.0/legalcode), [OFL](https://openfontlicense.org/).
