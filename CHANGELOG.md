@@ -15,3 +15,8 @@
 - Consolidated Brand Book, font catalog, standards and workflow.
 - RelayDoc subcommands, diagnostics, preview, PDF opening and verification.
 - Private template collection retained separately; public release candidate prepared for review.
+
+## Catalogue update - 2026-12-05
+
+- Added 16 German standards and 70 individual PDF editions (EN 27, RU 27, DE 16).
+- Added repeatable PDF build and article download links. Remaining translations marked EN.
