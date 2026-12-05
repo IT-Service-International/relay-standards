@@ -24,6 +24,10 @@ A unified framework for brand identity, open internet conventions, technical doc
 
 ![Brand color palette](assets/palette.svg)
 
+## Installation
+
+See [installation, update and uninstall](docs/INSTALL.md). From a trusted checkout: `./install.sh install` (no sudo).
+
 ## Quick start
 
 Requires Pandoc, XeLaTeX and texlua. Glow is optional for Markdown preview.

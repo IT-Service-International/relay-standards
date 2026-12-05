@@ -29,3 +29,6 @@ jobs:
         run: for script in bin/relay-doc tests/smoke.sh tests/ci-linux.sh; do bash -n "$script"; done
       - name: Render five profiles and verify font embedding
         run: bash tests/ci-linux.sh
+
+      - name: Verify installer lifecycle and PDF generation
+        run: bash tests/installer.sh

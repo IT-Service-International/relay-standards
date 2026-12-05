@@ -20,3 +20,5 @@ Linux-compatible profile check (requires dependencies listed in the workflow):
     bash tests/ci-linux.sh
 
 GitHub Actions tab shows results. A failed check requires investigation before release; branch rules are not changed by this workflow.
+
+The installer lifecycle test also checks install, update, status, uninstall, safe refusal of unrelated launchers, and PDF generation from the installed CLI in a path containing spaces.
