@@ -2,7 +2,7 @@
 """Render catalogue editions with RelayDoc; retain canonical links and verify embedding."""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-import argparse, re, subprocess, tempfile
+import argparse, os, re, subprocess, tempfile
 from urllib.parse import quote
 root=Path(__file__).resolve().parents[1]
 repo='https://github.com/IT-Service-International/relay-standards/blob/main/'
@@ -33,7 +33,15 @@ def render(task):
  with tempfile.TemporaryDirectory() as tmp:
   tmp=Path(tmp);inp=tmp/'document.md';pdf=tmp/'output.pdf'
   inp.write_text(text)
-  result=subprocess.run([str(root/'bin/relay-doc'),'render',str(inp),'--profile','business','--output',str(pdf)],cwd=root,capture_output=True,text=True)
+  if lang=='ar':
+   cache=Path(os.environ.get('TEXMFVAR',str(Path(tempfile.gettempdir())/'relay-tex-cache')))
+   cache.mkdir(parents=True,exist_ok=True)
+   env={**os.environ,'TEXMFVAR':str(cache),'TEXMFCACHE':str(cache)}
+   result=subprocess.run(['pandoc',str(inp),'--pdf-engine=lualatex','--template='+str(root/'templates/localized-ar.tex'),'--lua-filter='+str(root/'tools/rtl-code.lua'),'--syntax-highlighting=none','-o',str(pdf)],cwd=root,capture_output=True,text=True,env=env)
+   if not result.returncode:
+    subprocess.run(['texlua',str(root/'bin/check-pdf-fonts.lua'),str(pdf)],check=True,capture_output=True,text=True)
+  else:
+   result=subprocess.run([str(root/'bin/relay-doc'),'render',str(inp),'--profile','business','--output',str(pdf)],cwd=root,capture_output=True,text=True)
   if result.returncode or 'Missing character:' in result.stderr:
    raise RuntimeError(f'{lang}/{rel}: {result.stdout}\n{result.stderr}')
   pdf.replace(out)

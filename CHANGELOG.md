@@ -33,3 +33,9 @@
 ## Belarusian catalogue completed - 2026-12-05
 
 - All 27 Belarusian documents and individual PDFs completed; 135 editions in EN, RU, DE, NL and BE.
+
+## Arabic standards and RTL PDF support - 2026-12-05
+
+- Translated all 16 Arabic standards; 151 total PDF editions.
+- Added LuaLaTeX Arabic RTL template and LTR code blocks with verified embedded fonts.
+- Remaining Arabic guides and Azerbaijani edition pending.
