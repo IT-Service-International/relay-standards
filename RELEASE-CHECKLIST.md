@@ -14,9 +14,10 @@
 - [x] Check tracked filenames and common secret patterns across all five pre-audit commits
 - [x] Verify all 180 bundled font files against SHA256SUMS
 - [ ] Complete cross-platform validation and visual review of final publication
-- [ ] Approve version tag and explicitly authorize publication
+- [x] Owner explicitly authorized public access to the v1.1 release candidate (2026-12-05)
+- [ ] Approve final version tag
 
-Repository is hosted privately on GitHub; no public release has been made. Local full archive includes private files; do not upload it. The public candidate is a review artifact only.
+Repository is publicly accessible on GitHub as a release candidate; no final production release has been made. Local full archive includes private files; do not upload it. The public candidate remains a review artifact.
 
 ## Audit evidence (2026-12-05)
 
