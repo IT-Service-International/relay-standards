@@ -1,10 +1,10 @@
 ---
 title: "RELAY Brand Book"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.2"
 document-id: "RLY-BB-001"
-status: "Stable release v1.1.0"
+status: "Owner-approved update 2026-12-09"
 ---
 
 # Identity
@@ -65,4 +65,38 @@ A4, 25 mm margins, 1.15 line spacing; title 22 pt; H1 16 pt; H2 13 pt; H3 11 pt 
 
 # Governance
 
-RSC-001 through RSC-016 are the normative reference. Version 1.1.0 was approved for public release by the owner on 2026-12-06. Verify visual rendering, links, accessibility, factual claims and licenses. Exact logo artwork, clear space, print CMYK and translated assets remain future work.
+RSC-001 through RSC-016 are the normative reference. Version 1.1.0 was approved for public release by the owner on 2026-12-06. Verify visual rendering, links, accessibility, factual claims and licenses.
+
+
+# Approved artwork v1.0
+
+Owner-approved on 2026-12-09: six originals and twelve RELAY_ compositions, static and animated. Light and dark emblems are primary assets. Monochrome is the black-and-white print edition. Pencil, pen and minimal drawings are supplementary illustrations, not replacements for primary emblems.
+
+Use the light emblem in Light mode and the dark emblem in Dark mode. Auto follows the resolved device theme and preserves a saved manual choice. Keep proportions, the terminal string n0hup@relay:~$ _, both thin neon rings, illuminated clouds and the left moon edge. Do not stretch, clip the frame or amplify the glow.
+
+Only the underscore after RELAY may blink, with a 1.2-second period. The wordmark must not shift. Honor reduced-motion preferences and use static versions for printing. The terminal inscription inside the image stays static.
+
+Physical print proofs, minimum readable size, measured clear space, CMYK output and fully vectorized masters remain pending. The supplied SVGs contain raster artwork and live text.
+
+[Catalog](https://n0hup.nl/brand/v1.0/)
+
+| RELAY_ | HEX |
+|---|---|
+| Light | #526B57 |
+| Dark | #8CF5A4 |
+| Monochrome | #404040 |
+| Pencil | #737373 |
+| Pen / Minimal | #4B4B4B |
+
+The handle contains a zero: `n0hup`.
+
+## Revision 1.2 / 2026-12-09
+
+RELAY Brand Assets v1.0.
+
+
+![Light](assets/brand/v1.0/primary/relay-light.png){width=42%} ![Dark](assets/brand/v1.0/primary/relay-dark.png){width=42%}
+
+![Monochrome](assets/brand/v1.0/print/relay-monochrome.png){width=42%} ![Pencil](assets/brand/v1.0/illustrative/relay-pencil.png){width=42%}
+
+![Pen](assets/brand/v1.0/illustrative/relay-pen.png){width=42%} ![Minimal](assets/brand/v1.0/illustrative/relay-minimal.png){width=42%}

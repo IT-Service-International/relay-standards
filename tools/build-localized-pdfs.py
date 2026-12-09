@@ -24,6 +24,8 @@ def render(task):
  # PDF links must work outside the original checkout. SVG previews become labelled links.
  def rewrite(m):
   image,label,url=m.groups()
+  if image and url.endswith(".png") and not url.startswith(("http:","https:")):
+   return "!["+label+"]("+str((src.parent/url).resolve())+")"
   if url.startswith(('http:','https:','mailto:','#')):target=url
   else:
    raw,sep,anchor=url.partition('#')

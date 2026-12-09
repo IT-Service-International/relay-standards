@@ -1,10 +1,10 @@
 ---
 title: "Typography & Colors"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.2"
 document-id: "RSC-004"
-status: "Stable release v1.1.0"
+status: "Owner-approved update 2026-12-09"
 ---
 
 # Dark palette
@@ -39,3 +39,30 @@ Use green-on-black for technical channels and restrained white layouts for busin
 |---|---|---|
 | 1.0 | 2026-12-05 | Initial baseline |
 | 1.1 | 2026-12-05 | Consolidated release candidate |
+
+
+# Approved artwork v1.0
+
+Owner-approved on 2026-12-09: six originals and twelve RELAY_ compositions, static and animated. Light and dark emblems are primary assets. Monochrome is the black-and-white print edition. Pencil, pen and minimal drawings are supplementary illustrations, not replacements for primary emblems.
+
+Use the light emblem in Light mode and the dark emblem in Dark mode. Auto follows the resolved device theme and preserves a saved manual choice. Keep proportions, the terminal string n0hup@relay:~$ _, both thin neon rings, illuminated clouds and the left moon edge. Do not stretch, clip the frame or amplify the glow.
+
+Only the underscore after RELAY may blink, with a 1.2-second period. The wordmark must not shift. Honor reduced-motion preferences and use static versions for printing. The terminal inscription inside the image stays static.
+
+Physical print proofs, minimum readable size, measured clear space, CMYK output and fully vectorized masters remain pending. The supplied SVGs contain raster artwork and live text.
+
+[Catalog](https://n0hup.nl/brand/v1.0/)
+
+| RELAY_ | HEX |
+|---|---|
+| Light | #526B57 |
+| Dark | #8CF5A4 |
+| Monochrome | #404040 |
+| Pencil | #737373 |
+| Pen / Minimal | #4B4B4B |
+
+The handle contains a zero: `n0hup`.
+
+## Revision 1.2 / 2026-12-09
+
+RELAY Brand Assets v1.0.

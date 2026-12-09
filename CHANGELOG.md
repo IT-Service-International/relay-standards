@@ -53,3 +53,10 @@
 - RTL Arabic layout, embedded font verification, five RelayDoc profiles, and licensed font library.
 - GitHub primary repository and Codeberg source mirror.
 - macOS smoke tests passed. Linux and Windows compatibility is not independently certified.
+
+## Brand documentation update - 2026-12-09
+
+- Brand Book and RSC-004 revision 1.2 incorporate the owner-approved Brand Assets v1.0.
+- Six original emblems and twelve static and animated RELAY_ compositions.
+- Pencil, pen and minimal editions are supplementary illustrations.
+- Seven language editions updated; printing, theme selection, cursor motion and wordmark colors documented.

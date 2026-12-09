@@ -1,10 +1,10 @@
 ---
 title: "Tipoqrafiya və rənglər"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.2"
 document-id: "RSC-004"
-status: "Sabit buraxılış v1.1.0"
+status: "Owner-approved update 2026-12-09"
 ---
 
 # Tünd palitra
@@ -39,3 +39,29 @@ Texniki kanallarda qara üzərində yaşıl, biznesdə təmkinli ağ tərtibat. 
 |---|---|---|
 | 1.0 | 2026-12-05 | İlkin baza |
 | 1.1 | 2026-12-05 | Birləşdirilmiş buraxılış namizədi |
+
+
+# Təsdiqlənmiş qrafika v1.0
+
+Sahib 2026-12-09 tarixində altı orijinalı və on iki statik və animasiyalı RELAY_ kompozisiyasını təsdiqləyib. Açıq və tünd emblemlər əsasdır. Monoxrom versiya ağ-qara çap üçündür. Karandaş, qələm və minimal rəsmlər əlavə illüstrasiyalardır, əsas emblemləri əvəz etmir.
+
+Emblem açıq və ya tünd mövzuya uyğun seçilir. Avto cihaz mövzusunu və saxlanmış əl seçimini nəzərə alır. Proporsiyaları, n0hup@relay:~$ _ sətrini, iki nazik neon halqanı, buludların və ayın sol kənarının işığını qoruyun. Şəkli dartmayın, halqaları kəsməyin və parıltını artırmayın.
+
+Yalnız RELAY-dən sonrakı alt xətt 1,2 saniyəlik dövrlə yanıb-sönə bilər. Yazı yerini dəyişmir. Azaldılmış hərəkət seçiminə hörmət edin; çap üçün statik versiyadan istifadə edin. Şəklin daxilindəki yazı statik qalır.
+
+Fiziki çap sınağı, minimum oxunaqlı ölçü, ölçülmüş qoruyucu sahə, CMYK və tam vektor orijinalları hələ yoxlanmalıdır. SVG fayllarında rastr qrafika və mətn var.
+
+[Kataloq](https://n0hup.nl/brand/v1.0/)
+
+| RELAY_ | HEX |
+|---|---|
+| Light | #526B57 |
+| Dark | #8CF5A4 |
+| Monochrome | #404040 |
+| Pencil | #737373 |
+| Pen / Minimal | #4B4B4B |
+
+
+## Revision 1.2 / 2026-12-09
+
+RELAY Brand Assets v1.0.

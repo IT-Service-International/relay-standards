@@ -57,7 +57,7 @@ labels={'en':'English','ru':'Русский','de':'Deutsch','nl':'Nederlands','b
 with tempfile.TemporaryDirectory(dir=root) as tmp:
  stage=Path(tmp)/'portal';stage.mkdir();(stage/'articles').mkdir();(stage/'files').mkdir()
  copied={}
- for source in [*sorted((root/'docs').rglob('*.pdf')),*sorted((root/'assets').glob('*.png')),*sorted((root/'assets').glob('*.svg'))]:
+ for source in [*sorted((root/'docs').rglob('*.pdf')),*sorted((root/'assets').rglob('*.png')),*sorted((root/'assets').rglob('*.svg'))]:
   rel=source.relative_to(root).as_posix();dest='files/'+rel.replace('/','--');shutil.copy2(source,stage/dest);copied[rel]=dest
  langs=cfg['languages']
  for src in sources:

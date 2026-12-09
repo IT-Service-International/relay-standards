@@ -1,10 +1,10 @@
 ---
 title: "RELAY Brend Kitabı"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.2"
 document-id: "RLY-BB-001"
-status: "Sabit buraxılış v1.1.0"
+status: "Owner-approved update 2026-12-09"
 ---
 
 # Kimlik
@@ -65,4 +65,37 @@ A4, 25 mm kənar, 1.15 interval; başlıq 22 pt; H1 16 pt; H2 13 pt; H3 11 pt qa
 
 # İdarəetmə
 
-RSC-001-dən RSC-016-dək normativ istinadlardır. 1.1.0 versiyası sahib tərəfindən 2026-12-06 tarixində təsdiqlənib. Vizual görünüş, keçidlər, əlçatanlıq, fakt iddiaları və lisenziyalar yoxlanmalıdır. Dəqiq loqo, qoruyucu sahə, çap CMYK və tərcümə edilmiş vizual resurslar gələcək işlərdir.
+RSC-001-dən RSC-016-dək normativ istinadlardır. 1.1.0 versiyası sahib tərəfindən 2026-12-06 tarixində təsdiqlənib. Vizual görünüş, keçidlər, əlçatanlıq, fakt iddiaları və lisenziyalar yoxlanmalıdır.
+
+
+# Təsdiqlənmiş qrafika v1.0
+
+Sahib 2026-12-09 tarixində altı orijinalı və on iki statik və animasiyalı RELAY_ kompozisiyasını təsdiqləyib. Açıq və tünd emblemlər əsasdır. Monoxrom versiya ağ-qara çap üçündür. Karandaş, qələm və minimal rəsmlər əlavə illüstrasiyalardır, əsas emblemləri əvəz etmir.
+
+Emblem açıq və ya tünd mövzuya uyğun seçilir. Avto cihaz mövzusunu və saxlanmış əl seçimini nəzərə alır. Proporsiyaları, n0hup@relay:~$ _ sətrini, iki nazik neon halqanı, buludların və ayın sol kənarının işığını qoruyun. Şəkli dartmayın, halqaları kəsməyin və parıltını artırmayın.
+
+Yalnız RELAY-dən sonrakı alt xətt 1,2 saniyəlik dövrlə yanıb-sönə bilər. Yazı yerini dəyişmir. Azaldılmış hərəkət seçiminə hörmət edin; çap üçün statik versiyadan istifadə edin. Şəklin daxilindəki yazı statik qalır.
+
+Fiziki çap sınağı, minimum oxunaqlı ölçü, ölçülmüş qoruyucu sahə, CMYK və tam vektor orijinalları hələ yoxlanmalıdır. SVG fayllarında rastr qrafika və mətn var.
+
+[Kataloq](https://n0hup.nl/brand/v1.0/)
+
+| RELAY_ | HEX |
+|---|---|
+| Light | #526B57 |
+| Dark | #8CF5A4 |
+| Monochrome | #404040 |
+| Pencil | #737373 |
+| Pen / Minimal | #4B4B4B |
+
+
+## Revision 1.2 / 2026-12-09
+
+RELAY Brand Assets v1.0.
+
+
+![Light](assets/brand/v1.0/primary/relay-light.png){width=42%} ![Dark](assets/brand/v1.0/primary/relay-dark.png){width=42%}
+
+![Monochrome](assets/brand/v1.0/print/relay-monochrome.png){width=42%} ![Pencil](assets/brand/v1.0/illustrative/relay-pencil.png){width=42%}
+
+![Pen](assets/brand/v1.0/illustrative/relay-pen.png){width=42%} ![Minimal](assets/brand/v1.0/illustrative/relay-minimal.png){width=42%}
