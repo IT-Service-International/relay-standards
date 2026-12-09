@@ -24,7 +24,7 @@ F5 сохраняет файл и открывает Markdown в Glow. Пров�
 
 ## Контрольный список релиза
 
-- Прочитайте RSC-001 – RSC-016, проверьте BRAND-BOOK.md.
+- Прочитайте [RSC-001](https://n0hup.nl/docs/standards/articles/ru--standards--RSC-001-brand-identity.html) – [RSC-016](https://n0hup.nl/docs/standards/articles/ru--standards--RSC-016-font-library-licensing.html), проверьте BRAND-BOOK.md.
 - Проверьте 5 профилей PDF и все шрифты.
 - Сохраните оригинальные уведомления, контрольные суммы и атрибуцию.
 - Исключите internal/, локальные модифицированные шрифты и чувствительные данные.

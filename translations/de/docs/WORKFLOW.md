@@ -24,7 +24,7 @@ F5 speichert und zeigt Markdown in Glow an. Mit der eigenen Vim-Version testen. 
 
 ## Freigabecheckliste
 
-- RSC-001 bis RSC-016 lesen; BRAND-BOOK.md prüfen.
+- [RSC-001](https://n0hup.nl/docs/standards/articles/de--standards--RSC-001-brand-identity.html) bis [RSC-016](https://n0hup.nl/docs/standards/articles/de--standards--RSC-016-font-library-licensing.html) lesen; BRAND-BOOK.md prüfen.
 - Fünf PDF-Profile und sämtliche Schriftprüfungen validieren.
 - Originalhinweise, Prüfsummen und Namensnennung bewahren.
 - internal/, lokale gepatchte Schriften und vertrauliche Daten ausschließen.

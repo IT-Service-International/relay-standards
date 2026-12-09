@@ -39,4 +39,4 @@ Controleer bestanden met SHA256SUMS per familie. Het manifest registreert licent
 
 ## PDF-insluiting
 
-Normale publicatie gebruikt subset-insluiting. RelayDoc controleert ingesloten lettertypen automatisch en stopt bij mislukking. Ontvanger heeft geen geïnstalleerde lettertypen nodig. Omzeil nooit licentiebeperkingen. PDF/A en toegankelijkheid vereisen aparte validatie. Zie RSC-016 en https://openfontlicense.org/ofl-faq/.
+Normale publicatie gebruikt subset-insluiting. RelayDoc controleert ingesloten lettertypen automatisch en stopt bij mislukking. Ontvanger heeft geen geïnstalleerde lettertypen nodig. Omzeil nooit licentiebeperkingen. PDF/A en toegankelijkheid vereisen aparte validatie. Zie [RSC-016](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-016-font-library-licensing.html) en https://openfontlicense.org/ofl-faq/.

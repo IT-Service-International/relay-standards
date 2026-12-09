@@ -1,8 +1,8 @@
 ---
 title: "E-mail en berichten"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.1.1"
 document-id: "RSC-002"
 status: "Stabiele release v1.1.0"
 ---
@@ -45,7 +45,7 @@ Postvakken: relay@n0hup.nl (algemeen); engage@n0hup.nl (klanten/contracten); tal
 
 Automatische onderwerpen volgen [RELAY][CATEGORY] Description, met INCIDENT, MAINTENANCE, RELEASE, SECURITY, RECOVERY of REPORT. Behoud Message-ID, In-Reply-To en References via de mailbibliotheek.
 
-Referenties: RFC 3676, RFC 5322. Het handtekeningscheidingsteken is een erkende conventie voor platte tekst; de lege regel en plaatsing van de groet zijn RELAY-specifiek.
+Referenties: [RFC 3676](https://www.rfc-editor.org/rfc/rfc3676.html), [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322.html). Het handtekeningscheidingsteken is een erkende conventie voor platte tekst; de lege regel en plaatsing van de groet zijn RELAY-specifiek.
 
 ## Revisiegeschiedenis
 
@@ -53,3 +53,7 @@ Referenties: RFC 3676, RFC 5322. Het handtekeningscheidingsteken is een erkende 
 |---|---|---|
 | 1.0 | 2026-12-05 | Initiële basis |
 | 1.1 | 2026-12-05 | Geconsolideerde releasekandidaat |
+
+## RFC- en RSC-hyperlinks / 1.1.1
+
+2026-12-09. RFC- en RSC-hyperlinks.

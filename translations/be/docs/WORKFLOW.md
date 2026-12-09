@@ -24,7 +24,7 @@ F5 захоўвае і паказвае Markdown у Glow. Праверыць у 
 
 ## Кантрольны спіс рэлізу
 
-- Прачытаць RSC-001 да RSC-016; праверыць BRAND-BOOK.md.
+- Прачытаць [RSC-001](https://n0hup.nl/docs/standards/articles/be--standards--RSC-001-brand-identity.html) да [RSC-016](https://n0hup.nl/docs/standards/articles/be--standards--RSC-016-font-library-licensing.html); праверыць BRAND-BOOK.md.
 - Праверыць пяць PDF-профіляў і ўсе праверкі шрыфтоў.
 - Захаваць арыгінальныя паведамленні, кантрольныя сумы і атрыбуцыю.
 - Выключыць internal/, лакальныя мадыфікаваныя шрыфты і адчувальныя даныя.

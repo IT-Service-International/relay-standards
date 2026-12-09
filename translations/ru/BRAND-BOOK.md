@@ -2,7 +2,7 @@
 title: "Брендбук RELAY"
 author: "n0hup // RELAY"
 date: "2026-12-09"
-version: "1.2"
+version: "1.2.1"
 document-id: "RLY-BB-001"
 status: "Owner-approved update 2026-12-09"
 lang: ru
@@ -33,7 +33,7 @@ Connection lost. Mission continues.
 | Приглушённый | #73927A | Нейтральная граница | #D1D5DB |
 | Граница | #274831 | | |
 
-Используйте технический тёмный режим на сайте, BBS и CLI; белый и графит для печати. Обеспечивайте контраст и видимый фокус. Цвет не является единственным индикатором статуса. Действующий общий CSS остаётся источником реализации сайта. См. RSC-004.
+Используйте технический тёмный режим на сайте, BBS и CLI; белый и графит для печати. Обеспечивайте контраст и видимый фокус. Цвет не является единственным индикатором статуса. Действующий общий CSS остаётся источником реализации сайта. См. [RSC-004](https://n0hup.nl/docs/standards/articles/ru--standards--RSC-004-typography-colors.html).
 
 # Типографика
 
@@ -56,7 +56,7 @@ n0hup.nl
 Connection lost. Mission continues.
 ```
 
-Используйте краткие ответы, сохраняйте атрибуцию официальной переписки, разделяйте RELAY и Eurodesign. Настройки Outlook и текстовых сообщений: RSC-002. Сетевой этикет: RSC-003.
+Используйте краткие ответы, сохраняйте атрибуцию официальной переписки, разделяйте RELAY и Eurodesign. Настройки Outlook и текстовых сообщений: [RSC-002](https://n0hup.nl/docs/standards/articles/ru--standards--RSC-002-email-messaging.html). Сетевой этикет: [RSC-003](https://n0hup.nl/docs/standards/articles/ru--standards--RSC-003-netiquette-conduct.html).
 
 # Публикация
 
@@ -66,7 +66,7 @@ A4, поля 25 мм, интервал 1,15, название 22 pt, H1 16 pt, H
 
 # Управление
 
-RSC-001 – RSC-016 - нормативный источник. Версия 1.1.0 утверждена владельцем к публичному выпуску 2026-12-06. Проверяйте отображение, ссылки, доступность, фактические утверждения и лицензии.
+[RSC-001](https://n0hup.nl/docs/standards/articles/ru--standards--RSC-001-brand-identity.html) – [RSC-016](https://n0hup.nl/docs/standards/articles/ru--standards--RSC-016-font-library-licensing.html) - нормативный источник. Версия 1.1.0 утверждена владельцем к публичному выпуску 2026-12-06. Проверяйте отображение, ссылки, доступность, фактические утверждения и лицензии.
 
 
 # Утверждённая графика v1.0
@@ -100,3 +100,7 @@ RELAY Brand Assets v1.0.
 ![Monochrome](assets/brand/v1.0/print/relay-monochrome.png){width=42%} ![Pencil](assets/brand/v1.0/illustrative/relay-pencil.png){width=42%}
 
 ![Pen](assets/brand/v1.0/illustrative/relay-pen.png){width=42%} ![Minimal](assets/brand/v1.0/illustrative/relay-minimal.png){width=42%}
+
+## Гиперссылки RFC и RSC / 1.2.1
+
+2026-12-09. Гиперссылки RFC и RSC.

@@ -1,8 +1,8 @@
 ---
 title: "Электронная пошта і паведамленні"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.1.1"
 document-id: "RSC-002"
 status: "Стабільны рэліз v1.1.0"
 ---
@@ -45,7 +45,7 @@ Connection lost. Mission continues.
 
 Аўтаматычныя тэмы: [RELAY][CATEGORY] Description, з INCIDENT, MAINTENANCE, RELEASE, SECURITY, RECOVERY або REPORT. Захоўваць Message-ID, In-Reply-To і References праз паштовую бібліятэку.
 
-Крыніцы: RFC 3676, RFC 5322. Раздзяляльнік подпісу з'яўляецца прызнанай канвенцыяй простага тэксту; пусты радок і размяшчэнне развітання спецыфічныя для RELAY.
+Крыніцы: [RFC 3676](https://www.rfc-editor.org/rfc/rfc3676.html), [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322.html). Раздзяляльнік подпісу з'яўляецца прызнанай канвенцыяй простага тэксту; пусты радок і размяшчэнне развітання спецыфічныя для RELAY.
 
 ## Гісторыя рэвізій
 
@@ -53,3 +53,7 @@ Connection lost. Mission continues.
 |---|---|---|
 | 1.0 | 2026-12-05 | Пачатковая аснова |
 | 1.1 | 2026-12-05 | Аб’яднаны кандыдат у рэліз |
+
+## Гіперспасылкі RFC і RSC / 1.1.1
+
+2026-12-09. Гіперспасылкі RFC і RSC.

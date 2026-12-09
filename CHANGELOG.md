@@ -6,7 +6,7 @@
 
 - Added bundled JetBrains Mono 2.304, OFL license, font inventory and macOS installation instructions. Renderer resolves the included fonts by file path; all five profiles smoke-tested.
 
-- Added RSC-016, expanded licensed font collection, local-only patched Hack variant, and mandatory embedding verification for generated PDFs.
+- Added [RSC-016](https://n0hup.nl/docs/standards/articles/standards--RSC-016-font-library-licensing.html), expanded licensed font collection, local-only patched Hack variant, and mandatory embedding verification for generated PDFs.
 
 - Added four internal business document templates (RLY-TPL-001 to RLY-TPL-004), editable Markdown and PDF previews. Private templates excluded from publication.
 
@@ -56,7 +56,14 @@
 
 ## Brand documentation update - 2026-12-09
 
-- Brand Book and RSC-004 revision 1.2 incorporate the owner-approved Brand Assets v1.0.
+- Brand Book and [RSC-004](https://n0hup.nl/docs/standards/articles/standards--RSC-004-typography-colors.html) revision 1.2 incorporate the owner-approved Brand Assets v1.0.
 - Six original emblems and twelve static and animated RELAY_ compositions.
 - Pencil, pen and minimal editions are supplementary illustrations.
 - Seven language editions updated; printing, theme selection, cursor motion and wordmark colors documented.
+
+## Reference hyperlinks - 2026-12-09
+
+- Added official RFC links and language-specific RSC links to prose sources and generated publications.
+- Both portal and PDF builders apply the same idempotent transform.
+- Existing links, metadata, code, filenames and quoted examples remain unchanged.
+- Other standards and specifications are inventoried separately; no guessed edition links are inserted.

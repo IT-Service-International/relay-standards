@@ -2,7 +2,7 @@
 title: "RELAY Brand Book"
 author: "n0hup // RELAY"
 date: "2026-12-09"
-version: "1.2"
+version: "1.2.1"
 document-id: "RLY-BB-001"
 status: "Owner-approved update 2026-12-09"
 ---
@@ -32,7 +32,7 @@ The handle uses a zero. RELAY is the callsign and service brand; IT Service Inte
 | Muted | #73927A | Neutral border | #D1D5DB |
 | Border | #274831 | | |
 
-Use technical dark mode on web, BBS and CLI; white and graphite for printable documents. Keep contrast and focus visible. Color is never the only status indicator. The live shared CSS remains authoritative for website implementation. See RSC-004.
+Use technical dark mode on web, BBS and CLI; white and graphite for printable documents. Keep contrast and focus visible. Color is never the only status indicator. The live shared CSS remains authoritative for website implementation. See [RSC-004](https://n0hup.nl/docs/standards/articles/standards--RSC-004-typography-colors.html).
 
 # Typography
 
@@ -55,7 +55,7 @@ n0hup.nl
 Connection lost. Mission continues.
 ```
 
-Use compact replies, retain formal message attribution, and separate Eurodesign from RELAY. Outlook settings and plain-text conventions: RSC-002. Netiquette: RSC-003.
+Use compact replies, retain formal message attribution, and separate Eurodesign from RELAY. Outlook settings and plain-text conventions: [RSC-002](https://n0hup.nl/docs/standards/articles/standards--RSC-002-email-messaging.html). Netiquette: [RSC-003](https://n0hup.nl/docs/standards/articles/standards--RSC-003-netiquette-conduct.html).
 
 # Publishing
 
@@ -65,7 +65,7 @@ A4, 25 mm margins, 1.15 line spacing; title 22 pt; H1 16 pt; H2 13 pt; H3 11 pt 
 
 # Governance
 
-RSC-001 through RSC-016 are the normative reference. Version 1.1.0 was approved for public release by the owner on 2026-12-06. Verify visual rendering, links, accessibility, factual claims and licenses.
+[RSC-001](https://n0hup.nl/docs/standards/articles/standards--RSC-001-brand-identity.html) through [RSC-016](https://n0hup.nl/docs/standards/articles/standards--RSC-016-font-library-licensing.html) are the normative reference. Version 1.1.0 was approved for public release by the owner on 2026-12-06. Verify visual rendering, links, accessibility, factual claims and licenses.
 
 
 # Approved artwork v1.0
@@ -100,3 +100,7 @@ RELAY Brand Assets v1.0.
 ![Monochrome](assets/brand/v1.0/print/relay-monochrome.png){width=42%} ![Pencil](assets/brand/v1.0/illustrative/relay-pencil.png){width=42%}
 
 ![Pen](assets/brand/v1.0/illustrative/relay-pen.png){width=42%} ![Minimal](assets/brand/v1.0/illustrative/relay-minimal.png){width=42%}
+
+## RFC and RSC hyperlinks / 1.2.1
+
+2026-12-09. RFC and RSC hyperlinks.

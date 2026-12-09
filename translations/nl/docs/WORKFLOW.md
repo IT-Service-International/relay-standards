@@ -24,7 +24,7 @@ F5 slaat op en toont Markdown in Glow. Test op je Vim-versie. Browser-/PDF-voorv
 
 ## Releasechecklist
 
-- Lees RSC-001 tot RSC-016; controleer BRAND-BOOK.md.
+- Lees [RSC-001](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-001-brand-identity.html) tot [RSC-016](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-016-font-library-licensing.html); controleer BRAND-BOOK.md.
 - Valideer vijf PDF-profielen en alle lettertypecontroles.
 - Behoud originele vermeldingen, controlesommen en naamsvermelding.
 - Sluit internal/, lokale aangepaste lettertypen en gevoelige gegevens uit.

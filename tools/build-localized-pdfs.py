@@ -4,6 +4,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import argparse, os, re, subprocess, tempfile
 from urllib.parse import quote
+from link_references import link_markdown
 root=Path(__file__).resolve().parents[1]
 repo='https://github.com/IT-Service-International/relay-standards/blob/main/'
 sources=[root/'BRAND-BOOK.md',root/'README.md',root/'LICENSING.md',root/'RELEASE-CHECKLIST.md',root/'fonts/README.md',*sorted((root/'standards').glob('*.md')),*sorted((root/'docs').glob('*.md'))]
@@ -20,7 +21,7 @@ def render(task):
  if not source.is_file():raise RuntimeError(f'Missing translation {source}')
  out=root/'docs/pdf/localized'/lang/(rel.as_posix().replace('/','--').removesuffix('.md')+'.pdf')
  out.parent.mkdir(parents=True,exist_ok=True)
- text=source.read_text()
+ text=link_markdown(source.read_text(),lang)
  # PDF links must work outside the original checkout. SVG previews become labelled links.
  def rewrite(m):
   image,label,url=m.groups()

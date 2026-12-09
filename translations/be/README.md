@@ -56,22 +56,22 @@
 
 | ID | Стандарт | Версія |
 |---|---|---|
-| RSC-001 | [Ідэнтычнасць брэнда](standards/RSC-001-brand-identity.md) | 1.1 |
-| RSC-002 | [Электронная пошта і паведамленні](standards/RSC-002-email-messaging.md) | 1.1 |
-| RSC-003 | [Сеткавы этыкет і паводзіны](standards/RSC-003-netiquette-conduct.md) | 1.1 |
-| RSC-004 | [Тыпаграфіка і колеры](standards/RSC-004-typography-colors.md) | 1.1 |
-| RSC-005 | [Інтэрнацыяналізацыя](standards/RSC-005-internationalization.md) | 1.1 |
-| RSC-006 | [Дата, час і журналяванне](standards/RSC-006-date-time-logging.md) | 1.1 |
-| RSC-007 | [Тэхнічная дакументацыя](standards/RSC-007-technical-documentation.md) | 1.1 |
-| RSC-008 | [Фарматы змесціва і медыя](standards/RSC-008-content-media-formats.md) | 1.1 |
-| RSC-009 | [Правілы наймення](standards/RSC-009-naming-conventions.md) | 1.1 |
-| RSC-010 | [Версіі і кіраванне рэлізамі](standards/RSC-010-versioning-release-management.md) | 1.1 |
-| RSC-011 | [Стандарт Markdown](standards/RSC-011-markdown-authoring.md) | 1.1 |
-| RSC-012 | [Тыпаграфіка і макет дакументаў](standards/RSC-012-document-typography-layout.md) | 1.1 |
-| RSC-013 | [Стандарт публікацыі PDF](standards/RSC-013-pdf-publishing.md) | 1.1 |
-| RSC-014 | [Шаблоны і профілі дакументаў](standards/RSC-014-document-templates-profiles.md) | 1.1 |
-| RSC-015 | [Найменне і класіфікацыя дакументаў](standards/RSC-015-document-naming-classification.md) | 1.1 |
-| RSC-016 | [Бібліятэка шрыфтоў і ліцэнзіі](standards/RSC-016-font-library-licensing.md) | 1.1 |
+| [RSC-001](https://n0hup.nl/docs/standards/articles/be--standards--RSC-001-brand-identity.html) | [Ідэнтычнасць брэнда](standards/RSC-001-brand-identity.md) | 1.1 |
+| [RSC-002](https://n0hup.nl/docs/standards/articles/be--standards--RSC-002-email-messaging.html) | [Электронная пошта і паведамленні](standards/RSC-002-email-messaging.md) | 1.1 |
+| [RSC-003](https://n0hup.nl/docs/standards/articles/be--standards--RSC-003-netiquette-conduct.html) | [Сеткавы этыкет і паводзіны](standards/RSC-003-netiquette-conduct.md) | 1.1 |
+| [RSC-004](https://n0hup.nl/docs/standards/articles/be--standards--RSC-004-typography-colors.html) | [Тыпаграфіка і колеры](standards/RSC-004-typography-colors.md) | 1.1 |
+| [RSC-005](https://n0hup.nl/docs/standards/articles/be--standards--RSC-005-internationalization.html) | [Інтэрнацыяналізацыя](standards/RSC-005-internationalization.md) | 1.1 |
+| [RSC-006](https://n0hup.nl/docs/standards/articles/be--standards--RSC-006-date-time-logging.html) | [Дата, час і журналяванне](standards/RSC-006-date-time-logging.md) | 1.1 |
+| [RSC-007](https://n0hup.nl/docs/standards/articles/be--standards--RSC-007-technical-documentation.html) | [Тэхнічная дакументацыя](standards/RSC-007-technical-documentation.md) | 1.1 |
+| [RSC-008](https://n0hup.nl/docs/standards/articles/be--standards--RSC-008-content-media-formats.html) | [Фарматы змесціва і медыя](standards/RSC-008-content-media-formats.md) | 1.1 |
+| [RSC-009](https://n0hup.nl/docs/standards/articles/be--standards--RSC-009-naming-conventions.html) | [Правілы наймення](standards/RSC-009-naming-conventions.md) | 1.1 |
+| [RSC-010](https://n0hup.nl/docs/standards/articles/be--standards--RSC-010-versioning-release-management.html) | [Версіі і кіраванне рэлізамі](standards/RSC-010-versioning-release-management.md) | 1.1 |
+| [RSC-011](https://n0hup.nl/docs/standards/articles/be--standards--RSC-011-markdown-authoring.html) | [Стандарт Markdown](standards/RSC-011-markdown-authoring.md) | 1.1 |
+| [RSC-012](https://n0hup.nl/docs/standards/articles/be--standards--RSC-012-document-typography-layout.html) | [Тыпаграфіка і макет дакументаў](standards/RSC-012-document-typography-layout.md) | 1.1 |
+| [RSC-013](https://n0hup.nl/docs/standards/articles/be--standards--RSC-013-pdf-publishing.html) | [Стандарт публікацыі PDF](standards/RSC-013-pdf-publishing.md) | 1.1 |
+| [RSC-014](https://n0hup.nl/docs/standards/articles/be--standards--RSC-014-document-templates-profiles.html) | [Шаблоны і профілі дакументаў](standards/RSC-014-document-templates-profiles.md) | 1.1 |
+| [RSC-015](https://n0hup.nl/docs/standards/articles/be--standards--RSC-015-document-naming-classification.html) | [Найменне і класіфікацыя дакументаў](standards/RSC-015-document-naming-classification.md) | 1.1 |
+| [RSC-016](https://n0hup.nl/docs/standards/articles/be--standards--RSC-016-font-library-licensing.html) | [Бібліятэка шрыфтоў і ліцэнзіі](standards/RSC-016-font-library-licensing.md) | 1.1 |
 
 ## Ліцэнзаванне
 

@@ -56,22 +56,22 @@
 
 | المعرف | المعيار | النسخة |
 |---|---|---|
-| RSC-001 | [هوية العلامة](standards/RSC-001-brand-identity.md) | 1.1 |
-| RSC-002 | [البريد والمراسلات](standards/RSC-002-email-messaging.md) | 1.1 |
-| RSC-003 | [آداب الشبكة والسلوك](standards/RSC-003-netiquette-conduct.md) | 1.1 |
-| RSC-004 | [الطباعة والألوان](standards/RSC-004-typography-colors.md) | 1.1 |
-| RSC-005 | [التدويل](standards/RSC-005-internationalization.md) | 1.1 |
-| RSC-006 | [التاريخ والوقت والسجلات](standards/RSC-006-date-time-logging.md) | 1.1 |
-| RSC-007 | [التوثيق التقني](standards/RSC-007-technical-documentation.md) | 1.1 |
-| RSC-008 | [تنسيقات المحتوى والوسائط](standards/RSC-008-content-media-formats.md) | 1.1 |
-| RSC-009 | [قواعد التسمية](standards/RSC-009-naming-conventions.md) | 1.1 |
-| RSC-010 | [إدارة النسخ والإصدارات](standards/RSC-010-versioning-release-management.md) | 1.1 |
-| RSC-011 | [معيار Markdown](standards/RSC-011-markdown-authoring.md) | 1.1 |
-| RSC-012 | [طباعة الوثائق وتخطيطها](standards/RSC-012-document-typography-layout.md) | 1.1 |
-| RSC-013 | [معيار نشر PDF](standards/RSC-013-pdf-publishing.md) | 1.1 |
-| RSC-014 | [قوالب الوثائق وملفات التعريف](standards/RSC-014-document-templates-profiles.md) | 1.1 |
-| RSC-015 | [تسمية الوثائق وتصنيفها](standards/RSC-015-document-naming-classification.md) | 1.1 |
-| RSC-016 | [مكتبة الخطوط والتراخيص](standards/RSC-016-font-library-licensing.md) | 1.1 |
+| [RSC-001](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-001-brand-identity.html) | [هوية العلامة](standards/RSC-001-brand-identity.md) | 1.1 |
+| [RSC-002](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-002-email-messaging.html) | [البريد والمراسلات](standards/RSC-002-email-messaging.md) | 1.1 |
+| [RSC-003](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-003-netiquette-conduct.html) | [آداب الشبكة والسلوك](standards/RSC-003-netiquette-conduct.md) | 1.1 |
+| [RSC-004](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-004-typography-colors.html) | [الطباعة والألوان](standards/RSC-004-typography-colors.md) | 1.1 |
+| [RSC-005](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-005-internationalization.html) | [التدويل](standards/RSC-005-internationalization.md) | 1.1 |
+| [RSC-006](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-006-date-time-logging.html) | [التاريخ والوقت والسجلات](standards/RSC-006-date-time-logging.md) | 1.1 |
+| [RSC-007](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-007-technical-documentation.html) | [التوثيق التقني](standards/RSC-007-technical-documentation.md) | 1.1 |
+| [RSC-008](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-008-content-media-formats.html) | [تنسيقات المحتوى والوسائط](standards/RSC-008-content-media-formats.md) | 1.1 |
+| [RSC-009](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-009-naming-conventions.html) | [قواعد التسمية](standards/RSC-009-naming-conventions.md) | 1.1 |
+| [RSC-010](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-010-versioning-release-management.html) | [إدارة النسخ والإصدارات](standards/RSC-010-versioning-release-management.md) | 1.1 |
+| [RSC-011](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-011-markdown-authoring.html) | [معيار Markdown](standards/RSC-011-markdown-authoring.md) | 1.1 |
+| [RSC-012](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-012-document-typography-layout.html) | [طباعة الوثائق وتخطيطها](standards/RSC-012-document-typography-layout.md) | 1.1 |
+| [RSC-013](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-013-pdf-publishing.html) | [معيار نشر PDF](standards/RSC-013-pdf-publishing.md) | 1.1 |
+| [RSC-014](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-014-document-templates-profiles.html) | [قوالب الوثائق وملفات التعريف](standards/RSC-014-document-templates-profiles.md) | 1.1 |
+| [RSC-015](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-015-document-naming-classification.html) | [تسمية الوثائق وتصنيفها](standards/RSC-015-document-naming-classification.md) | 1.1 |
+| [RSC-016](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-016-font-library-licensing.html) | [مكتبة الخطوط والتراخيص](standards/RSC-016-font-library-licensing.md) | 1.1 |
 
 ## الترخيص
 

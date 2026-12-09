@@ -1,8 +1,8 @@
 ---
 title: "Email & Messaging"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.1.1"
 document-id: "RSC-002"
 status: "Stable release v1.1.0"
 ---
@@ -45,7 +45,7 @@ Mailboxes: relay@n0hup.nl (general); engage@n0hup.nl (clients/contracts); talent
 
 Automated subjects follow [RELAY][CATEGORY] Description, with INCIDENT, MAINTENANCE, RELEASE, SECURITY, RECOVERY or REPORT. Preserve Message-ID, In-Reply-To and References through the mail library.
 
-References: RFC 3676, RFC 5322. The signature separator is a recognized plain-text convention; blank line and sign-off placement are RELAY-specific.
+References: [RFC 3676](https://www.rfc-editor.org/rfc/rfc3676.html), [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322.html). The signature separator is a recognized plain-text convention; blank line and sign-off placement are RELAY-specific.
 
 ## Revision history
 
@@ -53,3 +53,7 @@ References: RFC 3676, RFC 5322. The signature separator is a recognized plain-te
 |---|---|---|
 | 1.0 | 2026-12-05 | Initial baseline |
 | 1.1 | 2026-12-05 | Consolidated release candidate |
+
+## RFC and RSC hyperlinks / 1.1.1
+
+2026-12-09. RFC and RSC hyperlinks.

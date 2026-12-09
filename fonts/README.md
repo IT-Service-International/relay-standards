@@ -39,4 +39,4 @@ Verify files with the per-family SHA256SUMS. The manifest records per-file licen
 
 ## PDF embedding
 
-Normal publication uses subset embedding. RelayDoc verifies embedded font resources automatically and stops if the check fails. The recipient does not need the installed fonts. Never override a license embedding restriction. PDF/A and accessibility require separate validation. See RSC-016 and https://openfontlicense.org/ofl-faq/.
+Normal publication uses subset embedding. RelayDoc verifies embedded font resources automatically and stops if the check fails. The recipient does not need the installed fonts. Never override a license embedding restriction. PDF/A and accessibility require separate validation. See [RSC-016](https://n0hup.nl/docs/standards/articles/standards--RSC-016-font-library-licensing.html) and https://openfontlicense.org/ofl-faq/.

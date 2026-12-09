@@ -1,8 +1,8 @@
 ---
 title: "Netiquette und Verhalten"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.1.1"
 document-id: "RSC-003"
 status: "Stabile Version v1.1.0"
 lang: de
@@ -21,7 +21,7 @@ lang: de
 
 Gilt für BBS, IRC, FidoNet, Codeberg und E-Mail. Öffentlich zugängliche Angebote können zusätzliche Moderations- und Datenschutzverfahren benötigen.
 
-Referenz: RFC 1855 (informativ; historische Empfehlungen, an moderne Dienste angepasst).
+Referenz: [RFC 1855](https://www.rfc-editor.org/rfc/rfc1855.html) (informativ; historische Empfehlungen, an moderne Dienste angepasst).
 
 ## Änderungshistorie
 
@@ -29,3 +29,7 @@ Referenz: RFC 1855 (informativ; historische Empfehlungen, an moderne Dienste ang
 |---|---|---|
 | 1.0 | 2026-12-05 | Erste Basisversion |
 | 1.1 | 2026-12-05 | Konsolidierter Release-Kandidat |
+
+## RFC- und RSC-Hyperlinks / 1.1.1
+
+2026-12-09. RFC- und RSC-Hyperlinks.

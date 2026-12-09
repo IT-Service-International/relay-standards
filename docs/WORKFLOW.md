@@ -24,7 +24,7 @@ F5 saves then previews Markdown in Glow. Test on your Vim version. Browser/PDF p
 
 ## Release checklist
 
-- Read RSC-001 to RSC-016; review BRAND-BOOK.md.
+- Read [RSC-001](https://n0hup.nl/docs/standards/articles/standards--RSC-001-brand-identity.html) to [RSC-016](https://n0hup.nl/docs/standards/articles/standards--RSC-016-font-library-licensing.html); review BRAND-BOOK.md.
 - Validate 5 PDF profiles and all font checks.
 - Preserve original notices, checksums and attribution.
 - Exclude internal/, local-only patched fonts and sensitive data.

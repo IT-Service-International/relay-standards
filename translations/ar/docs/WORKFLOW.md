@@ -24,7 +24,7 @@ nnoremap <F5> :w<CR>:execute '!glow -p ' . shellescape(expand('%:p'))<CR>
 
 ## قائمة مراجعة الإصدار
 
-- اقرأ RSC-001 إلى RSC-016 وراجع BRAND-BOOK.md.
+- اقرأ [RSC-001](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-001-brand-identity.html) إلى [RSC-016](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-016-font-library-licensing.html) وراجع BRAND-BOOK.md.
 - تحقق من ملفات PDF التعريفية الخمسة وفحوص الخطوط.
 - احفظ الإشعارات الأصلية والمجاميع الاختبارية ونسب التأليف.
 - استبعد internal/ والخطوط المعدلة المحلية والبيانات الحساسة.

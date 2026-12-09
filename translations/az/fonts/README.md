@@ -39,4 +39,4 @@ Hər ailənin SHA256SUMS ilə yoxlayın. Manifest lisenziya, mənbə URL, ailə/
 
 ## PDF yerləşdirilməsi
 
-Adi nəşr alt çoxluq yerləşdirilməsindən istifadə edir. RelayDoc resursları avtomatik yoxlayır və uğursuzluqda dayanır. Alıcıya şrift quraşdırmaq lazım deyil. Lisenziya məhdudiyyətini keçməyin. PDF/A və əlçatanlıq ayrıca yoxlanmalıdır. Bax RSC-016 və https://openfontlicense.org/ofl-faq/.
+Adi nəşr alt çoxluq yerləşdirilməsindən istifadə edir. RelayDoc resursları avtomatik yoxlayır və uğursuzluqda dayanır. Alıcıya şrift quraşdırmaq lazım deyil. Lisenziya məhdudiyyətini keçməyin. PDF/A və əlçatanlıq ayrıca yoxlanmalıdır. Bax [RSC-016](https://n0hup.nl/docs/standards/articles/az--standards--RSC-016-font-library-licensing.html) və https://openfontlicense.org/ofl-faq/.

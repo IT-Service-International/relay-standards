@@ -3,6 +3,7 @@
 from pathlib import Path
 from html import escape
 from urllib.parse import quote, unquote
+from link_references import link_markdown
 import json, re, shutil, subprocess, tempfile
 root=Path(__file__).resolve().parents[1]
 cfg=json.loads((root/'tools/portal-config.json').read_text())
@@ -40,7 +41,7 @@ def content_link(src,val,lang='en'):
  return cfg['repo']+'/blob/main/'+quote(rel,safe='/')+suffix
 def convert(src,lang='en'):
  actual=translated(src.relative_to(root).as_posix(),lang)
- raw=subprocess.check_output(['pandoc','--from=markdown-raw_html-raw_tex','--to=html5',str(actual)],text=True)
+ raw=subprocess.check_output(['pandoc','--from=markdown-raw_html-raw_tex','--to=html5'],input=link_markdown(actual.read_text(),lang),text=True)
  raw = re.sub(r'(?m)^-- $', '--&#32;', raw)
  raw = re.sub(r'^<h1[^>]*>.*?</h1>\s*', '', raw, count=1, flags=re.S) if not actual.read_text().startswith('---\n') else raw
  raw = re.sub(r'<(/?)h([1-5])(?=[ >])', lambda m: '<'+m[1]+'h'+str(int(m[2])+1), raw)

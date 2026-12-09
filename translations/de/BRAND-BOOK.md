@@ -2,7 +2,7 @@
 title: "RELAY Markenhandbuch"
 author: "n0hup // RELAY"
 date: "2026-12-09"
-version: "1.2"
+version: "1.2.1"
 document-id: "RLY-BB-001"
 status: "Owner-approved update 2026-12-09"
 ---
@@ -32,7 +32,7 @@ Der Benutzername enthält eine Null. RELAY ist Rufzeichen und Dienstleistungsmar
 | Gedämpft | #73927A | Neutraler Rahmen | #D1D5DB |
 | Rahmen | #274831 | | |
 
-Dunkles technisches Design im Web, BBS und CLI; Weiß und Graphit für Druckdokumente. Kontrast und Fokus sichtbar halten. Farbe ist niemals der einzige Statusindikator. Maßgeblich für die Website ist das aktive gemeinsame CSS. Siehe RSC-004.
+Dunkles technisches Design im Web, BBS und CLI; Weiß und Graphit für Druckdokumente. Kontrast und Fokus sichtbar halten. Farbe ist niemals der einzige Statusindikator. Maßgeblich für die Website ist das aktive gemeinsame CSS. Siehe [RSC-004](https://n0hup.nl/docs/standards/articles/de--standards--RSC-004-typography-colors.html).
 
 # Typografie
 
@@ -55,7 +55,7 @@ n0hup.nl
 Connection lost. Mission continues.
 ```
 
-Antworten kurz halten, formale Angaben zur ursprünglichen Nachricht beibehalten und Eurodesign von RELAY trennen. Outlook-Einstellungen und Klartextkonventionen: RSC-002. Netiquette: RSC-003.
+Antworten kurz halten, formale Angaben zur ursprünglichen Nachricht beibehalten und Eurodesign von RELAY trennen. Outlook-Einstellungen und Klartextkonventionen: [RSC-002](https://n0hup.nl/docs/standards/articles/de--standards--RSC-002-email-messaging.html). Netiquette: [RSC-003](https://n0hup.nl/docs/standards/articles/de--standards--RSC-003-netiquette-conduct.html).
 
 # Veröffentlichung
 
@@ -65,7 +65,7 @@ A4, 25 mm Rand, Zeilenabstand 1,15; Titel 22 pt; H1 16 pt; H2 13 pt; H3 11 pt fe
 
 # Governance
 
-RSC-001 bis RSC-016 sind die normative Referenz. Version 1.1.0 wurde am 2026-12-06 vom Eigentümer zur Veröffentlichung freigegeben. Darstellung, Links, Barrierefreiheit, Tatsachenbehauptungen und Lizenzen prüfen.
+[RSC-001](https://n0hup.nl/docs/standards/articles/de--standards--RSC-001-brand-identity.html) bis [RSC-016](https://n0hup.nl/docs/standards/articles/de--standards--RSC-016-font-library-licensing.html) sind die normative Referenz. Version 1.1.0 wurde am 2026-12-06 vom Eigentümer zur Veröffentlichung freigegeben. Darstellung, Links, Barrierefreiheit, Tatsachenbehauptungen und Lizenzen prüfen.
 
 
 # Freigegebene Grafiken v1.0
@@ -99,3 +99,7 @@ RELAY Brand Assets v1.0.
 ![Monochrome](assets/brand/v1.0/print/relay-monochrome.png){width=42%} ![Pencil](assets/brand/v1.0/illustrative/relay-pencil.png){width=42%}
 
 ![Pen](assets/brand/v1.0/illustrative/relay-pen.png){width=42%} ![Minimal](assets/brand/v1.0/illustrative/relay-minimal.png){width=42%}
+
+## RFC- und RSC-Hyperlinks / 1.2.1
+
+2026-12-09. RFC- und RSC-Hyperlinks.

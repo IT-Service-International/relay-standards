@@ -1,8 +1,8 @@
 ---
 title: "البريد الإلكتروني والمراسلات"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.1.1"
 document-id: "RSC-002"
 status: "إصدار مستقر v1.1.0"
 ---
@@ -45,7 +45,7 @@ Connection lost. Mission continues.
 
 تتبع العناوين الآلية [RELAY][CATEGORY] Description، مع INCIDENT أو MAINTENANCE أو RELEASE أو SECURITY أو RECOVERY أو REPORT. تُحفظ Message-ID وIn-Reply-To وReferences عبر مكتبة البريد.
 
-المراجع: RFC 3676 وRFC 5322. فاصل التوقيع عرف معترف به في النص العادي؛ السطر الفارغ وموقع التحية خاصان بـ RELAY.
+المراجع: [RFC 3676](https://www.rfc-editor.org/rfc/rfc3676.html) وRFC 5322. فاصل التوقيع عرف معترف به في النص العادي؛ السطر الفارغ وموقع التحية خاصان بـ RELAY.
 
 ## سجل المراجعات
 
@@ -53,3 +53,7 @@ Connection lost. Mission continues.
 |---|---|---|
 | 1.0 | 2026-12-05 | الأساس الأولي |
 | 1.1 | 2026-12-05 | مرشح الإصدار الموحد |
+
+## روابط RFC وRSC / 1.1.1
+
+2026-12-09. روابط RFC وRSC.

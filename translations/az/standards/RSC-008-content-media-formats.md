@@ -1,8 +1,8 @@
 ---
 title: "Məzmun və media formatları"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.1.1"
 document-id: "RSC-008"
 status: "Sabit buraxılış v1.1.0"
 ---
@@ -19,7 +19,7 @@ status: "Sabit buraxılış v1.1.0"
 
 Avtomatik formatlı poçtda multipart/alternative ilə sadə mətn və HTML alternativləri tövsiyə olunur. Əlavələr uyğun MIME növləri və mənalı fayl adlarından istifadə edir. Poçtun serializasiyası üçün standart kitabxanalar. Mətn versiyaları əsas məzmunu mütləq saxlamalıdır. Yalnız şəkilli deyil, mətn imzalarına üstünlük verin.
 
-İstinad: RFC 2046 (MIME media növləri); müasir növlər öz qeydiyyatlarına uyğundur.
+İstinad: [RFC 2046](https://www.rfc-editor.org/rfc/rfc2046.html) (MIME media növləri); müasir növlər öz qeydiyyatlarına uyğundur.
 
 ## Dəyişiklik tarixçəsi
 
@@ -27,3 +27,7 @@ Avtomatik formatlı poçtda multipart/alternative ilə sadə mətn və HTML alte
 |---|---|---|
 | 1.0 | 2026-12-05 | İlkin baza |
 | 1.1 | 2026-12-05 | Birləşdirilmiş buraxılış namizədi |
+
+## RFC və RSC hiperkeçidləri / 1.1.1
+
+2026-12-09. RFC və RSC hiperkeçidləri.

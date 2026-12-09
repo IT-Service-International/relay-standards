@@ -56,22 +56,22 @@ Render aləti nəşrdən əvvəl şrift yerləşdirilməsini yoxlayır və mövc
 
 | ID | Standart | Versiya |
 |---|---|---|
-| RSC-001 | [Brend kimliyi](standards/RSC-001-brand-identity.md) | 1.1 |
-| RSC-002 | [Elektron poçt və mesajlaşma](standards/RSC-002-email-messaging.md) | 1.1 |
-| RSC-003 | [Şəbəkə etiketi və davranış](standards/RSC-003-netiquette-conduct.md) | 1.1 |
-| RSC-004 | [Tipoqrafiya və rənglər](standards/RSC-004-typography-colors.md) | 1.1 |
-| RSC-005 | [Beynəlmiləlləşdirmə](standards/RSC-005-internationalization.md) | 1.1 |
-| RSC-006 | [Tarix, vaxt və jurnallaşdırma](standards/RSC-006-date-time-logging.md) | 1.1 |
-| RSC-007 | [Texniki sənədləşmə](standards/RSC-007-technical-documentation.md) | 1.1 |
-| RSC-008 | [Məzmun və media formatları](standards/RSC-008-content-media-formats.md) | 1.1 |
-| RSC-009 | [Adlandırma qaydaları](standards/RSC-009-naming-conventions.md) | 1.1 |
-| RSC-010 | [Versiyalaşdırma və buraxılışların idarə edilməsi](standards/RSC-010-versioning-release-management.md) | 1.1 |
-| RSC-011 | [Markdown tərtib standartı](standards/RSC-011-markdown-authoring.md) | 1.1 |
-| RSC-012 | [Sənədlərin tipoqrafiyası və tərtibatı](standards/RSC-012-document-typography-layout.md) | 1.1 |
-| RSC-013 | [PDF nəşr standartı](standards/RSC-013-pdf-publishing.md) | 1.1 |
-| RSC-014 | [Sənəd şablonları və profilləri](standards/RSC-014-document-templates-profiles.md) | 1.1 |
-| RSC-015 | [Sənədlərin adlandırılması və təsnifatı](standards/RSC-015-document-naming-classification.md) | 1.1 |
-| RSC-016 | [Şrift kitabxanası və lisenziyalar](standards/RSC-016-font-library-licensing.md) | 1.1 |
+| [RSC-001](https://n0hup.nl/docs/standards/articles/az--standards--RSC-001-brand-identity.html) | [Brend kimliyi](standards/RSC-001-brand-identity.md) | 1.1 |
+| [RSC-002](https://n0hup.nl/docs/standards/articles/az--standards--RSC-002-email-messaging.html) | [Elektron poçt və mesajlaşma](standards/RSC-002-email-messaging.md) | 1.1 |
+| [RSC-003](https://n0hup.nl/docs/standards/articles/az--standards--RSC-003-netiquette-conduct.html) | [Şəbəkə etiketi və davranış](standards/RSC-003-netiquette-conduct.md) | 1.1 |
+| [RSC-004](https://n0hup.nl/docs/standards/articles/az--standards--RSC-004-typography-colors.html) | [Tipoqrafiya və rənglər](standards/RSC-004-typography-colors.md) | 1.1 |
+| [RSC-005](https://n0hup.nl/docs/standards/articles/az--standards--RSC-005-internationalization.html) | [Beynəlmiləlləşdirmə](standards/RSC-005-internationalization.md) | 1.1 |
+| [RSC-006](https://n0hup.nl/docs/standards/articles/az--standards--RSC-006-date-time-logging.html) | [Tarix, vaxt və jurnallaşdırma](standards/RSC-006-date-time-logging.md) | 1.1 |
+| [RSC-007](https://n0hup.nl/docs/standards/articles/az--standards--RSC-007-technical-documentation.html) | [Texniki sənədləşmə](standards/RSC-007-technical-documentation.md) | 1.1 |
+| [RSC-008](https://n0hup.nl/docs/standards/articles/az--standards--RSC-008-content-media-formats.html) | [Məzmun və media formatları](standards/RSC-008-content-media-formats.md) | 1.1 |
+| [RSC-009](https://n0hup.nl/docs/standards/articles/az--standards--RSC-009-naming-conventions.html) | [Adlandırma qaydaları](standards/RSC-009-naming-conventions.md) | 1.1 |
+| [RSC-010](https://n0hup.nl/docs/standards/articles/az--standards--RSC-010-versioning-release-management.html) | [Versiyalaşdırma və buraxılışların idarə edilməsi](standards/RSC-010-versioning-release-management.md) | 1.1 |
+| [RSC-011](https://n0hup.nl/docs/standards/articles/az--standards--RSC-011-markdown-authoring.html) | [Markdown tərtib standartı](standards/RSC-011-markdown-authoring.md) | 1.1 |
+| [RSC-012](https://n0hup.nl/docs/standards/articles/az--standards--RSC-012-document-typography-layout.html) | [Sənədlərin tipoqrafiyası və tərtibatı](standards/RSC-012-document-typography-layout.md) | 1.1 |
+| [RSC-013](https://n0hup.nl/docs/standards/articles/az--standards--RSC-013-pdf-publishing.html) | [PDF nəşr standartı](standards/RSC-013-pdf-publishing.md) | 1.1 |
+| [RSC-014](https://n0hup.nl/docs/standards/articles/az--standards--RSC-014-document-templates-profiles.html) | [Sənəd şablonları və profilləri](standards/RSC-014-document-templates-profiles.md) | 1.1 |
+| [RSC-015](https://n0hup.nl/docs/standards/articles/az--standards--RSC-015-document-naming-classification.html) | [Sənədlərin adlandırılması və təsnifatı](standards/RSC-015-document-naming-classification.md) | 1.1 |
+| [RSC-016](https://n0hup.nl/docs/standards/articles/az--standards--RSC-016-font-library-licensing.html) | [Şrift kitabxanası və lisenziyalar](standards/RSC-016-font-library-licensing.md) | 1.1 |
 
 ## Lisenziyalaşdırma
 

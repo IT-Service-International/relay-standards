@@ -1,8 +1,8 @@
 ---
 title: "E-Mail und Nachrichten"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.1.1"
 document-id: "RSC-002"
 status: "Stabile Version v1.1.0"
 lang: de
@@ -47,7 +47,7 @@ Postfächer: relay@n0hup.nl (allgemein), engage@n0hup.nl (Kunden/Verträge), tal
 
 Automatische Betreffzeilen: [RELAY][CATEGORY] Description, Kategorien INCIDENT, MAINTENANCE, RELEASE, SECURITY, RECOVERY oder REPORT. Message-ID, In-Reply-To und References in der Mailbibliothek erhalten.
 
-Referenzen: RFC 3676 und RFC 5322. Der Signaturtrenner ist eine etablierte Klartextkonvention; Leerzeile und Platzierung der Grußformel sind RELAY-spezifisch.
+Referenzen: [RFC 3676](https://www.rfc-editor.org/rfc/rfc3676.html) und [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322.html). Der Signaturtrenner ist eine etablierte Klartextkonvention; Leerzeile und Platzierung der Grußformel sind RELAY-spezifisch.
 
 ## Änderungshistorie
 
@@ -55,3 +55,7 @@ Referenzen: RFC 3676 und RFC 5322. Der Signaturtrenner ist eine etablierte Klart
 |---|---|---|
 | 1.0 | 2026-12-05 | Erste Basisversion |
 | 1.1 | 2026-12-05 | Konsolidierter Release-Kandidat |
+
+## RFC- und RSC-Hyperlinks / 1.1.1
+
+2026-12-09. RFC- und RSC-Hyperlinks.

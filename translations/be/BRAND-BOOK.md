@@ -2,7 +2,7 @@
 title: "Брэндбук RELAY"
 author: "n0hup // RELAY"
 date: "2026-12-09"
-version: "1.2"
+version: "1.2.1"
 document-id: "RLY-BB-001"
 status: "Owner-approved update 2026-12-09"
 ---
@@ -32,7 +32,7 @@ Connection lost. Mission continues.
 | Прыглушаны | #73927A | Нейтральная мяжа | #D1D5DB |
 | Мяжа | #274831 | | |
 
-Цёмны тэхнічны рэжым для сайта, BBS і CLI; белы і графіт для друкаваных дакументаў. Бачныя кантраст і фокус. Колер ніколі не адзіны індыкатар стану. Актуальны агульны CSS вызначае рэалізацыю сайта. Гл. RSC-004.
+Цёмны тэхнічны рэжым для сайта, BBS і CLI; белы і графіт для друкаваных дакументаў. Бачныя кантраст і фокус. Колер ніколі не адзіны індыкатар стану. Актуальны агульны CSS вызначае рэалізацыю сайта. Гл. [RSC-004](https://n0hup.nl/docs/standards/articles/be--standards--RSC-004-typography-colors.html).
 
 # Тыпаграфіка
 
@@ -55,7 +55,7 @@ n0hup.nl
 Connection lost. Mission continues.
 ```
 
-Кароткія адказы, фармальная атрыбуцыя, аддзяленне Eurodesign ад RELAY. Налады Outlook і просты тэкст: RSC-002. Сеткавы этыкет: RSC-003.
+Кароткія адказы, фармальная атрыбуцыя, аддзяленне Eurodesign ад RELAY. Налады Outlook і просты тэкст: [RSC-002](https://n0hup.nl/docs/standards/articles/be--standards--RSC-002-email-messaging.html). Сеткавы этыкет: [RSC-003](https://n0hup.nl/docs/standards/articles/be--standards--RSC-003-netiquette-conduct.html).
 
 # Публікацыя
 
@@ -65,7 +65,7 @@ A4, палі 25 mm, інтэрвал 1,15; назва 22 pt; H1 16 pt; H2 13 pt;
 
 # Кіраванне
 
-RSC-001 да RSC-016 - нарматыўныя спасылкі. Версія 1.1.0 зацверджана ўладальнікам 2026-12-06. Правяраць выгляд, спасылкі, даступнасць, фактычныя сцвярджэнні і ліцэнзіі.
+[RSC-001](https://n0hup.nl/docs/standards/articles/be--standards--RSC-001-brand-identity.html) да [RSC-016](https://n0hup.nl/docs/standards/articles/be--standards--RSC-016-font-library-licensing.html) - нарматыўныя спасылкі. Версія 1.1.0 зацверджана ўладальнікам 2026-12-06. Правяраць выгляд, спасылкі, даступнасць, фактычныя сцвярджэнні і ліцэнзіі.
 
 
 # Зацверджаная графіка v1.0
@@ -99,3 +99,7 @@ RELAY Brand Assets v1.0.
 ![Monochrome](assets/brand/v1.0/print/relay-monochrome.png){width=42%} ![Pencil](assets/brand/v1.0/illustrative/relay-pencil.png){width=42%}
 
 ![Pen](assets/brand/v1.0/illustrative/relay-pen.png){width=42%} ![Minimal](assets/brand/v1.0/illustrative/relay-minimal.png){width=42%}
+
+## Гіперспасылкі RFC і RSC / 1.2.1
+
+2026-12-09. Гіперспасылкі RFC і RSC.

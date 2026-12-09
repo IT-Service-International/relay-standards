@@ -39,4 +39,4 @@ Dateien mit SHA256SUMS je Familie prüfen. Manifest erfasst Lizenz, Quell-URL, F
 
 ## PDF-Einbettung
 
-Normale Veröffentlichung nutzt Teilmengeneinbettung. RelayDoc prüft eingebettete Schriftressourcen automatisch und stoppt bei Fehlern. Empfänger brauchen keine installierten Schriften. Einbettungsbeschränkungen niemals umgehen. PDF/A und Barrierefreiheit separat validieren. Siehe RSC-016 und https://openfontlicense.org/ofl-faq/.
+Normale Veröffentlichung nutzt Teilmengeneinbettung. RelayDoc prüft eingebettete Schriftressourcen automatisch und stoppt bei Fehlern. Empfänger brauchen keine installierten Schriften. Einbettungsbeschränkungen niemals umgehen. PDF/A und Barrierefreiheit separat validieren. Siehe [RSC-016](https://n0hup.nl/docs/standards/articles/de--standards--RSC-016-font-library-licensing.html) und https://openfontlicense.org/ofl-faq/.

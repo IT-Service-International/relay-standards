@@ -1,8 +1,8 @@
 ---
 title: "Elektron poçt və mesajlaşma"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.1.1"
 document-id: "RSC-002"
 status: "Sabit buraxılış v1.1.0"
 ---
@@ -45,7 +45,7 @@ Poçt qutuları: relay@n0hup.nl (ümumi); engage@n0hup.nl (müştəri/müqavilə
 
 Avtomatik mövzular: [RELAY][CATEGORY] Description, INCIDENT, MAINTENANCE, RELEASE, SECURITY, RECOVERY və ya REPORT. Poçt kitabxanasında Message-ID, In-Reply-To və References saxlanmalıdır.
 
-İstinadlar: RFC 3676, RFC 5322. İmza ayırıcısı sadə mətn konvensiyasıdır; boş sətir və salamlaşmanın yerləşməsi RELAY-a məxsusdur.
+İstinadlar: [RFC 3676](https://www.rfc-editor.org/rfc/rfc3676.html), [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322.html). İmza ayırıcısı sadə mətn konvensiyasıdır; boş sətir və salamlaşmanın yerləşməsi RELAY-a məxsusdur.
 
 ## Dəyişiklik tarixçəsi
 
@@ -53,3 +53,7 @@ Avtomatik mövzular: [RELAY][CATEGORY] Description, INCIDENT, MAINTENANCE, RELEA
 |---|---|---|
 | 1.0 | 2026-12-05 | İlkin baza |
 | 1.1 | 2026-12-05 | Birləşdirilmiş buraxılış namizədi |
+
+## RFC və RSC hiperkeçidləri / 1.1.1
+
+2026-12-09. RFC və RSC hiperkeçidləri.

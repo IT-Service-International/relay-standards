@@ -2,7 +2,7 @@
 title: "دليل علامة RELAY"
 author: "n0hup // RELAY"
 date: "2026-12-09"
-version: "1.2"
+version: "1.2.1"
 document-id: "RLY-BB-001"
 status: "Owner-approved update 2026-12-09"
 ---
@@ -32,7 +32,7 @@ Connection lost. Mission continues.
 | خافت | `#73927A` | حد محايد | `#D1D5DB` |
 | الحد | `#274831` | | |
 
-استخدم الوضع التقني الداكن على الويب وBBS وCLI، والأبيض والغرافيت في الوثائق المطبوعة. حافظ على وضوح التباين والتركيز. اللون ليس مؤشر الحالة الوحيد. ملف CSS المشترك الفعلي مرجع تنفيذ الموقع. انظر RSC-004.
+استخدم الوضع التقني الداكن على الويب وBBS وCLI، والأبيض والغرافيت في الوثائق المطبوعة. حافظ على وضوح التباين والتركيز. اللون ليس مؤشر الحالة الوحيد. ملف CSS المشترك الفعلي مرجع تنفيذ الموقع. انظر [RSC-004](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-004-typography-colors.html).
 
 # الطباعة
 
@@ -55,7 +55,7 @@ n0hup.nl
 Connection lost. Mission continues.
 ```
 
-اختصر الردود، واحفظ نسبة الرسالة الرسمية، وافصل Eurodesign عن RELAY. إعدادات Outlook وقواعد النص العادي: RSC-002. آداب الشبكة: RSC-003.
+اختصر الردود، واحفظ نسبة الرسالة الرسمية، وافصل Eurodesign عن RELAY. إعدادات Outlook وقواعد النص العادي: [RSC-002](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-002-email-messaging.html). آداب الشبكة: [RSC-003](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-003-netiquette-conduct.html).
 
 # النشر
 
@@ -65,7 +65,7 @@ A4، هوامش 25 mm، تباعد 1.15؛ العنوان 22 pt؛ H1 بحجم 16 
 
 # الحوكمة
 
-RSC-001 إلى RSC-016 المراجع المعيارية. وافق المالك على نشر الإصدار 1.1.0 بتاريخ 2026-12-06. راجع العرض والروابط وإمكانية الوصول والادعاءات الواقعية والتراخيص.
+[RSC-001](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-001-brand-identity.html) إلى [RSC-016](https://n0hup.nl/docs/standards/articles/ar--standards--RSC-016-font-library-licensing.html) المراجع المعيارية. وافق المالك على نشر الإصدار 1.1.0 بتاريخ 2026-12-06. راجع العرض والروابط وإمكانية الوصول والادعاءات الواقعية والتراخيص.
 
 
 # الرسومات المعتمدة v1.0
@@ -99,3 +99,7 @@ RELAY Brand Assets v1.0.
 ![Monochrome](assets/brand/v1.0/print/relay-monochrome.png){width=42%} ![Pencil](assets/brand/v1.0/illustrative/relay-pencil.png){width=42%}
 
 ![Pen](assets/brand/v1.0/illustrative/relay-pen.png){width=42%} ![Minimal](assets/brand/v1.0/illustrative/relay-minimal.png){width=42%}
+
+## روابط RFC وRSC / 1.2.1
+
+2026-12-09. روابط RFC وRSC.

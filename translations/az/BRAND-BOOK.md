@@ -2,7 +2,7 @@
 title: "RELAY Brend Kitabı"
 author: "n0hup // RELAY"
 date: "2026-12-09"
-version: "1.2"
+version: "1.2.1"
 document-id: "RLY-BB-001"
 status: "Owner-approved update 2026-12-09"
 ---
@@ -32,7 +32,7 @@ Connection lost. Mission continues.
 | Solğun | #73927A | Neytral sərhəd | #D1D5DB |
 | Sərhəd | #274831 | | |
 
-Veb, BBS və CLI üçün tünd texniki rejim, çap sənədləri üçün ağ və qrafit. Kontrast və fokus görünən olsun. Rəng yeganə vəziyyət göstəricisi deyil. Canlı ümumi CSS saytın tətbiqi üçün əsasdır. Bax RSC-004.
+Veb, BBS və CLI üçün tünd texniki rejim, çap sənədləri üçün ağ və qrafit. Kontrast və fokus görünən olsun. Rəng yeganə vəziyyət göstəricisi deyil. Canlı ümumi CSS saytın tətbiqi üçün əsasdır. Bax [RSC-004](https://n0hup.nl/docs/standards/articles/az--standards--RSC-004-typography-colors.html).
 
 # Tipoqrafiya
 
@@ -55,7 +55,7 @@ n0hup.nl
 Connection lost. Mission continues.
 ```
 
-Cavabları yığcam saxlayın, rəsmi mesaj atribusiyasını qoruyun və Eurodesign ilə RELAY-ı ayırın. Outlook parametrləri və sadə mətn konvensiyaları: RSC-002. Şəbəkə etiketi: RSC-003.
+Cavabları yığcam saxlayın, rəsmi mesaj atribusiyasını qoruyun və Eurodesign ilə RELAY-ı ayırın. Outlook parametrləri və sadə mətn konvensiyaları: [RSC-002](https://n0hup.nl/docs/standards/articles/az--standards--RSC-002-email-messaging.html). Şəbəkə etiketi: [RSC-003](https://n0hup.nl/docs/standards/articles/az--standards--RSC-003-netiquette-conduct.html).
 
 # Nəşr
 
@@ -99,3 +99,7 @@ RELAY Brand Assets v1.0.
 ![Monochrome](assets/brand/v1.0/print/relay-monochrome.png){width=42%} ![Pencil](assets/brand/v1.0/illustrative/relay-pencil.png){width=42%}
 
 ![Pen](assets/brand/v1.0/illustrative/relay-pen.png){width=42%} ![Minimal](assets/brand/v1.0/illustrative/relay-minimal.png){width=42%}
+
+## RFC və RSC hiperkeçidləri / 1.2.1
+
+2026-12-09. RFC və RSC hiperkeçidləri.

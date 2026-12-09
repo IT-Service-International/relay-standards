@@ -1,8 +1,8 @@
 ---
 title: "Электронная почта и сообщения"
 author: "n0hup // RELAY"
-date: "2026-12-05"
-version: "1.1"
+date: "2026-12-09"
+version: "1.1.1"
 document-id: "RSC-002"
 status: "Стабильный релиз v1.1.0"
 lang: ru
@@ -47,7 +47,7 @@ Connection lost. Mission continues.
 
 Темы автоматических сообщений: [RELAY][CATEGORY] Description; категории INCIDENT, MAINTENANCE, RELEASE, SECURITY, RECOVERY или REPORT. Почтовая библиотека должна сохранять Message-ID, In-Reply-To и References.
 
-Ссылки: RFC 3676, RFC 5322. Разделитель подписи является общепринятой текстовой конвенцией; пустая строка и размещение прощания - правила RELAY.
+Ссылки: [RFC 3676](https://www.rfc-editor.org/rfc/rfc3676.html), [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322.html). Разделитель подписи является общепринятой текстовой конвенцией; пустая строка и размещение прощания - правила RELAY.
 
 ## История изменений
 
@@ -55,3 +55,7 @@ Connection lost. Mission continues.
 |---|---|---|
 | 1.0 | 2026-12-05 | Исходная базовая версия |
 | 1.1 | 2026-12-05 | Консолидированный кандидат релиза |
+
+## Гиперссылки RFC и RSC / 1.1.1
+
+2026-12-09. Гиперссылки RFC и RSC.

@@ -56,22 +56,22 @@ De renderer controleert lettertype-insluiting vóór publicatie en weigert besta
 
 | ID | Standaard | Versie |
 |---|---|---|
-| RSC-001 | [Merkidentiteit](standards/RSC-001-brand-identity.md) | 1.1 |
-| RSC-002 | [E-mail en berichten](standards/RSC-002-email-messaging.md) | 1.1 |
-| RSC-003 | [Netiquette en gedrag](standards/RSC-003-netiquette-conduct.md) | 1.1 |
-| RSC-004 | [Typografie en kleuren](standards/RSC-004-typography-colors.md) | 1.1 |
-| RSC-005 | [Internationalisering](standards/RSC-005-internationalization.md) | 1.1 |
-| RSC-006 | [Datum, tijd en logging](standards/RSC-006-date-time-logging.md) | 1.1 |
-| RSC-007 | [Technische documentatie](standards/RSC-007-technical-documentation.md) | 1.1 |
-| RSC-008 | [Inhouds- en mediaformaten](standards/RSC-008-content-media-formats.md) | 1.1 |
-| RSC-009 | [Naamgevingsconventies](standards/RSC-009-naming-conventions.md) | 1.1 |
-| RSC-010 | [Versiebeheer en releasebeheer](standards/RSC-010-versioning-release-management.md) | 1.1 |
-| RSC-011 | [Standaard voor Markdown](standards/RSC-011-markdown-authoring.md) | 1.1 |
-| RSC-012 | [Documenttypografie en lay-out](standards/RSC-012-document-typography-layout.md) | 1.1 |
-| RSC-013 | [Standaard voor PDF-publicatie](standards/RSC-013-pdf-publishing.md) | 1.1 |
-| RSC-014 | [Documentsjablonen en profielen](standards/RSC-014-document-templates-profiles.md) | 1.1 |
-| RSC-015 | [Documentnaamgeving en classificatie](standards/RSC-015-document-naming-classification.md) | 1.1 |
-| RSC-016 | [Lettertypebibliotheek en licenties](standards/RSC-016-font-library-licensing.md) | 1.1 |
+| [RSC-001](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-001-brand-identity.html) | [Merkidentiteit](standards/RSC-001-brand-identity.md) | 1.1 |
+| [RSC-002](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-002-email-messaging.html) | [E-mail en berichten](standards/RSC-002-email-messaging.md) | 1.1 |
+| [RSC-003](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-003-netiquette-conduct.html) | [Netiquette en gedrag](standards/RSC-003-netiquette-conduct.md) | 1.1 |
+| [RSC-004](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-004-typography-colors.html) | [Typografie en kleuren](standards/RSC-004-typography-colors.md) | 1.1 |
+| [RSC-005](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-005-internationalization.html) | [Internationalisering](standards/RSC-005-internationalization.md) | 1.1 |
+| [RSC-006](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-006-date-time-logging.html) | [Datum, tijd en logging](standards/RSC-006-date-time-logging.md) | 1.1 |
+| [RSC-007](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-007-technical-documentation.html) | [Technische documentatie](standards/RSC-007-technical-documentation.md) | 1.1 |
+| [RSC-008](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-008-content-media-formats.html) | [Inhouds- en mediaformaten](standards/RSC-008-content-media-formats.md) | 1.1 |
+| [RSC-009](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-009-naming-conventions.html) | [Naamgevingsconventies](standards/RSC-009-naming-conventions.md) | 1.1 |
+| [RSC-010](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-010-versioning-release-management.html) | [Versiebeheer en releasebeheer](standards/RSC-010-versioning-release-management.md) | 1.1 |
+| [RSC-011](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-011-markdown-authoring.html) | [Standaard voor Markdown](standards/RSC-011-markdown-authoring.md) | 1.1 |
+| [RSC-012](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-012-document-typography-layout.html) | [Documenttypografie en lay-out](standards/RSC-012-document-typography-layout.md) | 1.1 |
+| [RSC-013](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-013-pdf-publishing.html) | [Standaard voor PDF-publicatie](standards/RSC-013-pdf-publishing.md) | 1.1 |
+| [RSC-014](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-014-document-templates-profiles.html) | [Documentsjablonen en profielen](standards/RSC-014-document-templates-profiles.md) | 1.1 |
+| [RSC-015](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-015-document-naming-classification.html) | [Documentnaamgeving en classificatie](standards/RSC-015-document-naming-classification.md) | 1.1 |
+| [RSC-016](https://n0hup.nl/docs/standards/articles/nl--standards--RSC-016-font-library-licensing.html) | [Lettertypebibliotheek en licenties](standards/RSC-016-font-library-licensing.md) | 1.1 |
 
 ## Licenties
 
